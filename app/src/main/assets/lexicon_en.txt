@@ -1,0 +1,554 @@
+# English lexicon: lemma|forms|register|uk|en|example|note uk|note en
+# register: n neutral, c colloquial, s slang, f filler/linking word, o formal
+# forms are comma separated inflections that resolve to the lemma
+a|an|n|неозначений артикль (один, якийсь)|indefinite article|a coffee, an idea|«an» перед голосним звуком: an apple, an hour.|«an» goes before a vowel sound: an apple, an hour.
+about||n|про; приблизно|on the subject of; roughly|It takes about twenty minutes.||
+actually||f|насправді, власне|in fact; to be honest|Actually, I'm fine.|Слово-зв'язка, щоб м'яко виправити чи уточнити. Не «актуально»!|Linking word to gently correct or add something.
+add|adds,added,adding|n|додати|put in as well|||
+afternoon|afternoons|n|день, пообідній час|the time between noon and evening|on Saturday afternoon||
+again||n|знову, ще раз|once more|Could you say that again?||
+agree|agrees,agreed,agreeing|n|погоджуватися|to have the same opinion|I agree with you.|Без «am»: «I agree», не «I am agree».|No «am»: «I agree», not «I am agree».
+alarm|alarms|n|будильник; тривога|alarm clock|I'll set your alarm.||
+all||n|усі, все|every one; everything|all in all||
+almost||n|майже|nearly|almost every day||
+alone||n|сам, на самоті|without other people|I live alone.||
+alongside||n|паралельно з, поряд із|together with|a side job alongside my studies||
+already||n|уже|before now|Have you ordered already?||
+always||n|завжди|at all times|||
+amazing||c|неймовірний, чудовий|wonderful|||
+and||n|і, та|also; plus|||
+another||n|ще один, інший|one more; a different one|Maybe another time?||
+any||n|якийсь, будь-який|some; whichever|Any ideas?||
+anything||n|щось; будь-що|any thing|Anything else?||
+anyway||f|у будь-якому разі, хай там як|in any case; to change the subject|Anyway, what are you doing at the weekend?|Повертає розмову в потрібне русло.|Brings the conversation back or moves it on.
+anywhere||n|будь-де, кудись|in or to any place|||
+apologise|apologises,apologised,apologising,apologize,apologizes|n|перепрошувати|to say sorry|||
+app|apps|c|застосунок|application on a phone|||
+apple|apples|n|яблуко|a round fruit|an apple||
+appliance|appliances|n|побутовий прилад|a machine used at home|a kitchen appliance||
+are|aren't|n|є (форма to be: ми/ви/вони)|form of «to be»|How are you?||
+around||n|навколо; поблизу; приблизно|nearby; about|the station around here||
+as||n|як; оскільки|like; because|||
+ask|asks,asked,asking|n|питати; просити|to put a question; to request|Can I ask you something?||
+at||n|о (час); в, біля (місце)|used for time and place|at eight, at the station||
+aww||c|ох, як мило|sound of finding something sweet|Aww, how cute!||
+bank|banks|n|банк|place for money|opposite the bank||
+basically||f|по суті, загалом|in short; essentially|Basically, we agree.|Слово-зв'язка для підсумку.|Linking word for summing up.
+battery|batteries|n|батарейка, акумулятор|stores power|recharge my batteries||
+be|been,being|n|бути|to exist; to have a quality|||
+beautiful||n|гарний, красивий|very pretty|||
+because||n|тому що, бо|for the reason that|||
+beer|beers|n|пиво|alcoholic drink|||
+before||n|до, перед; раніше|earlier than|||
+best||n|найкращий|better than all others|the best of the year||
+better||n|кращий, краще|more good|||
+big|bigger,biggest|n|великий|large|nothing big||
+bike|bikes|c|велосипед|bicycle|by bike||
+bill|bills|n|рахунок (у кафе)|the paper showing what you owe|Can we split the bill?||
+bit||c|трохи|a small amount|a bit tired||
+bored||n|якому нудно|feeling there's nothing to do|I'm bored.|«I'm bored» — мені нудно. «I'm boring» — я нудний!|«I'm bored» is how you feel; «I'm boring» means you're dull!
+boring||n|нудний|not interesting|||
+borrow|borrows,borrowed,borrowing|n|позичати (у когось)|to take and give back later|Could I borrow a pen?||
+borscht||n|борщ|beetroot soup|||
+bottle|bottles|n|пляшка|container for drinks|bottle opener||
+bread||n|хліб|baked food|fresh bread||
+break|breaks|n|перерва|a short rest|I need a break.||
+brilliant||c|чудовий, блискучий|excellent (British)|||
+build|builds,built,building|n|будувати, створювати|to make|||
+bump|bumps,bumped,bumping|n|наштовхнутися|to knock into|bumps into you||
+bus|buses|n|автобус|a big public road vehicle|by bus||
+busy||n|зайнятий; людно|having a lot to do; full of people|||
+but||n|але|however|||
+buy|buys,bought,buying|n|купувати|to pay for something|||
+by||n|біля; (транспортом); до (часу)|near; using; not later than|by bus, by the fountain||
+bye||c|бувай|goodbye|||
+café|cafés,cafe,cafes|n|кафе|a small coffee place|||
+cake|cakes|n|торт, тістечко|sweet baked food|||
+calm|calmer,calmest|n|спокійний|quiet and relaxed|||
+came||n|прийшов (минулий час come)|past of «come»|||
+can|can't,cannot|n|могти, вміти|to be able to|Can I pay by card?|«Can't» — не можу.|«Can't» means cannot.
+cappuccino||n|капучино|coffee with milk foam|||
+card|cards|n|картка|bank card|Can I pay by card?||
+cash||n|готівка|money in notes and coins|Card or cash?||
+catch|catches,caught,catching|n|ловити; встигнути (на транспорт); розчути|to get; to hear|I didn't catch that.||
+centre|center|n|центр|the middle|the city centre||
+change|changes,changed,changing|n|змінювати; зміна|to make different|change the subject||
+chaos||n|хаос|total disorder|||
+chat|chats,chatted,chatting|c|балачки; балакати|to talk casually|||
+cheap|cheaper,cheapest|n|дешевий|not expensive|||
+chicken||n|курка, курятина|a bird; its meat|chicken soup||
+chips||n|картопля фрі (брит.)|fried potato sticks (UK)|fish and chips||
+choose|chooses,chose,choosing|n|обирати|to pick|||
+city|cities|n|місто|a big town|||
+cleaning||n|прибирання|making things clean|cleaning rota||
+clear||n|ясний, чіткий|easy to understand|||
+close|closer,closest|n|близько, близький|near|I live really close.||
+club|clubs|n|клуб|place to dance at night|||
+coffee|coffees|n|кава|hot drink|||
+cold||n|холодний; застуда|low temperature; an illness|It's so cold today.||
+colleague|colleagues|n|колега|someone you work with|||
+come|comes,coming|n|приходити|to move towards|Come on!||
+completely||n|повністю|totally|||
+congrats||c|вітаю!|congratulations|||
+congratulations||n|вітаю! поздоровляю!|said when someone succeeds|||
+cons||n|мінуси|disadvantages|pros and cons||
+conversation|conversations|n|розмова|a talk|||
+cook|cooks,cooked,cooking|n|готувати (їжу)|to make food|||
+cost|costs,costing|n|коштувати|to have a price|How much does it cost?||
+could|couldn't|n|міг би (ввічливе прохання)|polite «can»|Could you repeat that?|Ввічливіше, ніж «can».|More polite than «can».
+course|courses|n|курс; звісно (of course)|a series of lessons|of course||
+cover|covers,covered,covering|n|покривати; замінити когось|to do someone's work for them|Tom can cover for me.||
+croissant|croissants|n|круасан|French pastry|||
+cute||c|милий|sweet, lovely|||
+day|days|n|день|24 hours|||
+deal||c|домовились!; угода|an agreement|Deal!||
+decide|decided,decides,deciding|n|вирішувати|to make a choice|||
+decision|decisions|n|рішення|a choice|||
+definitely||n|однозначно, точно|certainly|||
+depend|depends,depended|n|залежати|to be decided by|It depends.||
+did|didn't|n|робив (минулий час do)|past of «do»|Did you see the match?||
+different||n|інший, різний|not the same|||
+discuss|discussing,discussed|n|обговорювати|to talk about|||
+do|does,doing,done,doesn't,don't|n|робити; допоміжне дієслово|to perform; helper verb|I don't know.|З he/she/it — «doesn't»: she doesn't.|With he/she/it use «doesn't».
+doable||c|здійсненний, реально|possible to do|||
+dog|dogs|n|собака|pet animal|||
+door|doors|n|двері|you open it to enter|knock on my door||
+down||n|униз|towards a lower place|||
+drink|drinks,drank,drinking|n|пити; напій|to take liquid|||
+drive|drives,driving,drove|n|кермувати|to control a car|I'm driving today.||
+easy|easier,easiest|n|легкий, простий|not difficult|||
+eat|eats,ate,eating|n|їсти|to have food|||
+egg|eggs|n|яйце|food from a hen|||
+eight||n|вісім|8|||
+either||n|або; також (з запереченням)|one or the other|||
+else||n|ще, інше|other; more|Anything else?||
+empty||n|порожній|with nothing inside|||
+energy||n|енергія|strength to do things|||
+English||n|англійська|the English language|||
+enjoy|enjoys,enjoyed,enjoying|n|насолоджуватися|to like doing|||
+enough||n|досить|as much as needed|||
+espresso||n|еспресо|strong small coffee|||
+even||n|навіть|used for something surprising|||
+evening|evenings|n|вечір|time after the afternoon|||
+ever||n|колись|at any time|||
+every||n|кожен|each|every day||
+everyone|everyone's,everybody|n|усі, кожен|all people|||
+everything|everything's|n|усе|all things|||
+exactly||n|саме так, точно|precisely|||
+exam|exams|n|іспит|test at school or uni|||
+example|examples|n|приклад|a typical case|for example||
+excuse|excuses|n|вибачте (excuse me); виправдання|used to get attention politely|Excuse me, where's the station?||
+expensive||n|дорогий|costs a lot|||
+fail|failed,fails|n|провалити|not to pass|||
+fair||n|справедливий; «fair enough» — слушно|reasonable|Fair enough.|«Fair enough» — «справедливо, приймаю».|«Fair enough» accepts a point.
+family|families|n|родина|parents, children and relatives|||
+fan|fans|n|вболівальник, фанат|supporter|||
+fancy|fancies,fancied|c|хотіти (брит. розм.)|to want (British)|Do you fancy going out?||
+fast|faster,fastest|n|швидкий, швидко|quick|||
+feel|feels,feeling,felt|n|почуватися|to experience|feel at home||
+few||n|кілька|a small number|a few of us||
+film|films|n|фільм|a movie|||
+find|finds,finding,found|n|знаходити|to discover|||
+fine||n|нормально, добре|okay|I'm fine.||
+finish|finished,finishes,finishing|n|закінчувати|to end|||
+first||n|перший; спершу|number one; before anything else|||
+fish||n|риба|sea animal; its meat|||
+five||n|п'ять|5|||
+flat|flats|n|квартира (брит.)|apartment (UK)|||
+flatmate|flatmates|c|сусід по квартирі|person you share a flat with|||
+flatshare||c|спільна квартира|a flat shared with others|||
+floor|floors|n|поверх; підлога|level of a building|second floor||
+follow|follows,followed|n|іти за; слідувати|to come after|||
+food||n|їжа|what you eat|||
+foot|feet|n|нога (стопа)|part of the leg|on foot — пішки||
+football||n|футбол|ball game (soccer)|||
+for||n|для; на (час); за|in favour of; during|||
+forget|forgot,forgotten,forgets|n|забувати|not to remember|||
+forty||n|сорок|40|||
+fountain|fountains|n|фонтан|water feature|||
+free||n|вільний; безкоштовний|not busy; costs nothing|free time||
+freezing||c|дуже холодно|extremely cold|||
+fresh||n|свіжий|newly made|||
+Friday|Fridays|n|п'ятниця|day before Saturday|||
+fridge|fridges|c|холодильник|keeps food cold|||
+friend|friends,friend's|n|друг|someone you like and trust|||
+from||n|з, від|starting at|I'm from Ukraine.||
+fun||c|весело; веселощі|enjoyment|It'll be fun!||
+game|games|n|гра; матч|something you play|||
+get|gets,getting,got|n|отримувати; ставати; діставатися|to receive; to become; to arrive|get to work||
+give|gives,gave,given|n|давати|to hand over|||
+go|goes,going,gone,went|n|іти, їхати|to move somewhere|||
+good||n|добрий, гарний|nice; of high quality|||
+goodbye||n|до побачення|farewell|||
+grab|grabs,grabbed|c|схопити; швиденько взяти|to get quickly|grab a coffee||
+great||n|чудовий|very good|||
+guy|guys|c|хлопець; «you guys» — ви (компанія)|man; people|you guys||
+gym|gyms|n|спортзал|place to exercise|||
+ha||c|ха|laugh|||
+had||n|мав (минулий час have)|past of «have»|||
+half||n|половина|50%|||
+hand|hands|n|рука (кисть)|part of the arm|give me a hand — допоможи||
+happen|happened,happens|n|траплятися|to take place|What happened?||
+happy||n|щасливий|feeling good|||
+hard|harder,hardest|n|важкий; наполегливо|difficult|the hardest part||
+has|hasn't|n|має (he/she/it)|form of «have»|||
+have|haven't,having|n|мати; допоміжне дієслово|to own; helper verb|I have a lot to do.||
+he|he's|n|він|male person|||
+head|heads|n|голова|top of the body|in my head||
+hear|hears,heard|n|чути|to notice sounds|Good to hear.||
+hello||n|привіт, добрий день|greeting|||
+help|helps,helped,helping|n|допомагати; допомога|to make easier|||
+here|here's|n|тут; ось|in this place|Here's the bill.||
+hey||c|гей, привіт|casual hello|||
+hi||c|привіт|hello|||
+high|higher,highest|n|високий|tall; large in amount|||
+hmm||c|хм|thinking sound|||
+home||n|дім; вдома|where you live|at home||
+homework||n|домашнє завдання|school tasks done at home|||
+honest||n|чесний; «to be honest» — чесно кажучи|truthful|To be honest…|«To be honest» — м'який вступ до чесної думки.|«To be honest» softly introduces your real opinion.
+honestly||c|чесно|truly|||
+hope|hopes,hoped|n|сподіватися|to want something to happen|||
+hot||n|гарячий, спекотний|very warm|||
+hour|hours|n|година|60 minutes|an hour|«an hour» — бо «h» тут не вимовляється.|«an hour» because the «h» is silent.
+how|how's|n|як|in what way|How's it going?||
+hungry||n|голодний|wanting food|||
+hurry||n|поспіх|need to be quick|I'm in a hurry.||
+I|I'm,I've,I'll,I'd|n|я|the speaker|I'm fine.|Завжди з великої літери: I, I'm.|Always a capital letter: I, I'm.
+idea|ideas|n|ідея|a thought or plan|||
+if||n|якщо, чи|on condition that|||
+ill||n|хворий|sick|||
+important||n|важливий|matters a lot|||
+in||n|в, у|inside|||
+instead||n|натомість|in place of|||
+intention|intentions|n|намір|what you plan to do|||
+interesting||n|цікавий|catching attention|||
+into||n|в, у (рух всередину)|to the inside of|||
+invite|invites,invited|n|запрошувати|to ask to come|||
+is|isn't|n|є (he/she/it)|form of «to be»|||
+it|it's,it'll,its|n|воно, це|that thing|It's fine.||
+job|jobs|n|робота|paid work|||
+juice||n|сік|fruit drink|||
+just||n|просто; щойно; лише|simply; a moment ago; only|||
+keep|keeps,kept|n|тримати; продовжувати|to hold; to continue|keep going, keep the change||
+kind||n|добрий; вид, тип; «kind of» — типу, ніби|nice; type; sort of|That's very kind.|«Kind of» — розмовне «ніби, типу».|«Kind of» is casual for «sort of».
+kitchen|kitchens|n|кухня|room for cooking|||
+knackered||s|вичавлений, геть втомлений (брит.)|very tired (British slang)|I'm knackered.|Британський сленг, тільки з друзями.|British slang; use it with friends.
+knock|knocks,knocked|n|стукати|to hit a door to be let in|||
+know|knows,knew,known|n|знати|to have information|you know|«You know» — розмовна зв'язка «ну знаєш».|«You know» is a casual filler.
+large||n|великий|big|||
+last||n|останній; минулий|final; previous|last week||
+late|later|n|пізно; пізніше|after the right time|I'm late.||
+learn|learning,learns,learned,learnt|n|вчити, вивчати|to gain knowledge|I'm learning English.||
+left||n|ліворуч, лівий|opposite of right|on the left||
+lemonade||n|лимонад|sweet lemon drink|||
+let|let's,lets|n|дозволяти; «let's» — давай|to allow; let us|Let's go!||
+like|likes,liked|n|подобатися; як|to enjoy; similar to|I like it.||
+link|linking,links|n|зв'язувати|to connect|linking word||
+list|listed,lists|n|список; перелічити|items one after another|||
+little||n|маленький; трохи|small; a bit|||
+live|lives,lived,living|n|жити|to have your home|||
+loads||c|купа, багато|a lot|||
+loaf|loaves|n|буханець|a whole bread|a loaf of bread||
+local|locals|n|місцевий|from this place|||
+long||n|довгий; довго|not short|||
+look|looks,looked,looking|n|дивитися; виглядати; шукати (look for)|to see; to seem|You look tired.||
+lose|lost,loses|n|губити; загубитися|to not find|You look lost.||
+lot|lots|n|багато (a lot)|large amount|a lot of work||
+loud||n|гучний|noisy|||
+love|loves,loved|n|любити, обожнювати|to like very much|||
+lovely||c|чудовий, милий|very nice (British)|||
+low||n|низький|not high|low battery||
+luck||n|удача|good fortune|Good luck!||
+Lviv||n|Львів|city in Ukraine|||
+made||n|зроблений (від make)|past of «make»|||
+main||n|головний|most important|||
+make|makes,making|n|робити, створювати|to create|make sense||
+manage|manages,managed,managing|n|впоратися, встигати|to succeed in doing|||
+match|matches|n|матч|sports game|||
+maybe||n|можливо|perhaps|||
+me||n|мене, мені|object form of «I»|||
+mean|means,meant|f|означати; «I mean» — тобто|to signify|I mean…|«I mean» — уточнення: «тобто, я маю на увазі».|«I mean» clarifies what you said.
+meet|meets,met|n|зустрічати(ся)|to come together|Shall we meet at seven?||
+meeting|meetings|n|зустріч, нарада|planned gathering|||
+message|messages|n|повідомлення|a text|||
+metal||n|метал|iron, steel etc.|||
+milk||n|молоко|white drink|||
+mind|minds|n|розум; «never mind» — нічого|thinking|||
+mine||n|мій (без іменника)|belonging to me|||
+minute|minutes|n|хвилина|60 seconds|||
+miss|misses,missed,missing|n|сумувати; пропустити|to feel sad without; not to catch|I miss my family.||
+moment|moments|n|момент|a very short time|at the moment||
+month|months|n|місяць|about 30 days|||
+mood||n|настрій|how you feel|||
+more||n|більше|a larger amount|||
+morning|mornings|n|ранок|early part of the day|||
+most||n|найбільше, більшість|the largest amount|||
+motivate|motivates,motivated|n|мотивувати|to give a reason to act|||
+mountain|mountains|n|гора|high hill|||
+move|moves,moved,moving|n|рухатися; переїжджати; переносити|to change place|move it to tomorrow||
+much||n|багато|a lot (uncountable)|How much is it?||
+music||n|музика|songs and sounds|||
+my||n|мій|belonging to me|||
+myself||n|сам, себе|me (reflexive)|||
+name|names|n|ім'я, назва|what something is called|||
+natural||n|природний|normal; not forced|||
+need|needs,needed|n|потребувати|to require|I need a break.||
+neighbour|neighbours,neighbor,neighbors|n|сусід|person living next to you|||
+nervous||n|знервований|worried|||
+never||n|ніколи|at no time|||
+new||n|новий|not old|||
+next||n|наступний|following|next time||
+nice||n|гарний, приємний|pleasant|||
+night|nights|n|ніч|dark time|at night||
+no||n|ні; жоден|negative answer|No worries!||
+nobody||n|ніхто|no person|Nobody sticks to it.|З «nobody» дієслово стверджувальне: «Nobody knows».|Use a positive verb with «nobody».
+normal||n|звичайний|usual|||
+not||n|не|negation|||
+nothing||n|нічого|not anything|Nothing big.|«I know nothing» або «I don't know anything», але не «don't … nothing».|Say «I don't know anything», not «don't … nothing».
+now||n|зараз|at this time|||
+o'clock||n|година (рівно)|used with exact hours|at seven o'clock||
+of||n|(родовий відмінок), з|belonging to|a cup of coffee||
+off||n|геть; вихідний (day off)|away; not working|a day off||
+offer|offers,offered|n|пропонувати|to give the chance to take|||
+oh||c|о, ой|sound of surprise|||
+okay|ok|c|гаразд, нормально|all right|||
+on||n|на; увімкнений|resting on top; happening|on time, on foot||
+once||n|один раз|one time|once a week||
+one|ones|n|один|1|||
+open|opens,opened|n|відчиняти; відкритий|not closed|||
+opener|openers|n|відкривачка|tool to open|bottle opener||
+opinion|opinions|n|думка|what you think|in my opinion||
+opposite||n|навпроти; протилежний|facing|opposite the bank||
+option|options|n|варіант|a choice|||
+or||n|або, чи|alternative|||
+order|orders,ordered,ordering|n|замовляти|to ask for food or goods|||
+out||n|назовні|not inside|go out — піти розважитися||
+overall||n|загалом|in general|||
+oversleep|overslept|n|проспати|sleep too long|||
+park|parks|n|парк|green public area|||
+part|parts|n|частина|piece|||
+partly||n|частково|in part|||
+party|parties|n|вечірка|social event|||
+pass|passes,passed|n|скласти (іспит); проходити|to succeed in a test|||
+pasta||n|макарони, паста|Italian food|||
+patient||n|терплячий|able to wait calmly|Please be patient with me.||
+pay|pays,paid,paying|n|платити; зарплата|to give money|||
+pen|pens|n|ручка|tool for writing|||
+people||n|люди|persons|||
+perfect||n|ідеальний|without faults|||
+person|persons|n|людина|a human|||
+photo|photos|n|фото|picture|||
+pizza||n|піца|Italian dish|||
+place|places|n|місце|location|at my place — у мене вдома||
+plan|plans,planned,planning|n|план; планувати|idea for the future|||
+please||n|будь ласка|polite word for requests|||
+point|points|n|думка, суть; точка|idea; main thing|I see your point.||
+possible||n|можливий|can happen|||
+pound|pounds|n|фунт|British money|||
+prefer|prefers,preferred|n|віддавати перевагу|to like more|||
+pretty||c|досить; гарний|quite; nice-looking|pretty good||
+pricey||c|дорогуватий|expensive|||
+probably||n|мабуть, імовірно|likely|||
+problem|problems|n|проблема|difficulty|No problem!||
+project|projects|n|проєкт|planned work|||
+proper||c|справжній, нормальний|real; correct|proper borscht||
+pros||n|плюси|advantages|pros and cons||
+pub|pubs|n|паб|British bar|||
+put|puts|n|класти; сформулювати|to place; to express|let me put it simply||
+question|questions|n|питання|something you ask|||
+quick||n|швидкий|fast|||
+quiet||n|тихий|not loud|||
+quite||n|досить|fairly|||
+rather||n|радше; «I'd rather» — я б краще|preferably|I'd rather stay.||
+read|reads,reading|n|читати|to look at words|||
+ready||n|готовий|prepared|||
+really||n|справді, дуже|truly; very|||
+reason|reasons|n|причина|why something happens|||
+recently||n|нещодавно|not long ago|||
+recharge|recharges,recharged|n|перезарядити|to fill with energy again|||
+remember|remembers,remembered|n|пам'ятати, згадувати|not to forget|||
+rent|rents,renting,rented|n|оренда; орендувати|money for living somewhere|||
+repeat|repeats,repeated|n|повторювати|to say again|||
+reschedule|rescheduled|n|перенести (зустріч)|to change the time|||
+rest|rests,resting,rested|n|відпочинок; відпочивати|relaxation|||
+right||n|правий; праворуч; правильно|correct; opposite of left|right now||
+rota|rotas|c|графік чергувань (брит.)|schedule of turns|cleaning rota||
+room|rooms|n|кімната|part of a flat|||
+rough||c|важкий, кепський|hard, unpleasant|a rough day||
+run|runs,running,ran|n|бігати|to move fast on foot|||
+said||n|сказав (від say)|past of «say»|||
+salary|salaries|n|зарплата|money from work|||
+same||n|той самий|not different|||
+Saturday|Saturdays|n|субота|day after Friday|||
+save|saving,saved,saves|n|економити; рятувати|to keep; to rescue|power-saving mode||
+say|says,saying|n|казати|to speak words|||
+sea||n|море|salt water|||
+sec||c|секунду|a second|in a sec||
+second|seconds|n|другий; секунда|number two; short time|||
+see|sees,seen,saw,seeing|n|бачити; розуміти|to look; to understand|See you!||
+sell|sells,sold|n|продавати|to give for money|||
+send|sends,sent|n|надсилати|to make something go|||
+sense||n|сенс; чуття|meaning|It makes sense.||
+sentence|sentences|n|речення|group of words|||
+separately||n|окремо|not together|pay separately||
+serious||n|серйозний|important; not joking|||
+seriously||c|серйозно?|really?|||
+set|sets|n|ставити, встановлювати|to put; to adjust|set an alarm||
+seven||n|сім|7|||
+shall||n|(пропозиція) давай…?|used for suggestions|Shall we meet?||
+shame||n|шкода|a pity|What a shame.||
+share|shares,shared|n|ділити(ся)|to use together|||
+she|she's|n|вона|female person|||
+shift|shifts|n|зміна (на роботі)|work period|||
+shop|shops,shopping|n|магазин; купувати|store; to buy things|go shopping||
+short|shorter,shortest|n|короткий|not long|||
+show|shows,showed,shown|n|показувати|to let see|||
+side||n|бік; додатковий|edge; extra|side job — підробіток||
+simple||n|простий|easy|||
+simply||n|просто|in a simple way|||
+situation|situations|n|ситуація|what is happening|||
+sleep|sleeps,slept|n|спати; сон|to rest at night|||
+slow|slower,slowly|n|повільний, повільно|not fast|more slowly||
+small||n|маленький|little|||
+so||f|тож, отже; так|therefore; very|So, what's next?|«So» на початку — природний спосіб підсумувати.|«So» at the start is a natural way to sum up.
+some||n|трохи, деякі|a few; an amount|||
+someone||n|хтось|a person|||
+something||n|щось|a thing|||
+sometimes||n|іноді|now and then|||
+somewhere||n|десь, кудись|in some place|||
+soon||n|скоро|in a short time|||
+sorry||n|вибач, перепрошую|said to apologise|||
+sound|sounds,sounded|n|звучати|to seem from what you hear|Sounds good!||
+soup||n|суп|liquid food|||
+speak|speaks,speaking,spoke|n|говорити|to say words|||
+special||n|особливий|not ordinary|nothing special||
+spend|spent,spends|n|витрачати; проводити (час)|to use money or time|||
+spill|spilled,spilt|n|пролити|to let liquid fall|||
+split|splits|n|розділити|to divide|split the bill||
+spritzer||n|шорле (сік із газованою водою)|juice with sparkling water|||
+sport|sports|n|спорт|physical games|||
+star|stars|n|зірка|famous person; light in sky|||
+start|starts,started,starting|n|починати|to begin|||
+starving||c|страшенно голодний|very hungry|||
+station|stations|n|вокзал, станція|place for trains|||
+stay|stays,stayed,staying|n|залишатися|to remain|stay at home||
+step|steps|n|крок|one move|||
+stick|sticks,stuck|n|прилипати; «stick to» — дотримуватися|to follow|nobody sticks to it||
+still||n|досі, все ще|continuing|||
+straight||n|прямо|not turning|go straight on||
+stranger|strangers|n|незнайомець|unknown person|||
+street|streets|n|вулиця|road in town|||
+stressed||n|напружений|under pressure|||
+strong||n|міцний, сильний|powerful|||
+student|students|n|студент|person at uni|||
+study|studies,studied,studying|n|вчитися; навчання|to learn|||
+stumble|stumbles,stumbled|n|запинатися, спотикатися|to make mistakes when speaking|||
+subject|subjects|n|тема|topic|change the subject||
+suddenly||n|раптом|all at once|||
+suggest|suggests,suggested|n|пропонувати|to propose|||
+suit|suits|n|підходити (комусь)|to be convenient|Does seven suit you?||
+Sunday|Sundays|n|неділя|day after Saturday|||
+supermarket|supermarkets|n|супермаркет|big food shop|||
+sure||n|звісно; впевнений|certainly; certain|||
+survive|surviving,survived|n|виживати|to stay alive; to cope|||
+swamp|swamped|c|завалений (роботою)|overloaded|I'm swamped.||
+switch|switches|n|перемикати; «switch off» — відключитися|to change|||
+table|tables|n|стіл|furniture|||
+take|takes,taking,took,taken|n|брати; займати (час)|to get; to need time|It takes twenty minutes.||
+talk|talks,talking,talked|n|говорити, розмовляти|to speak|||
+tea||n|чай|hot drink|||
+teacher|teachers|n|викладач, вчитель|person who teaches|||
+tell|tells,told|n|розповідати, казати|to say to someone|||
+ten||n|десять|10|||
+test|tests|n|тест, іспит|exam|driving test||
+text|texts,texting|c|написати повідомлення|to send a phone message|Text me later.||
+than||n|ніж|used in comparisons|better than||
+thank|thanks|n|дякувати; дякую|to express gratitude|Thank you!||
+that|that's|n|той, це; що|the one there; which|That's great!||
+the||n|означений артикль|definite article|||
+their||n|їхній|belonging to them|||
+them||n|їх, їм|object of «they»|||
+then||n|потім; тоді|after that; in that case|See you then!||
+there|there's|n|там; «there is» — є|in that place|There's a problem.||
+they|they're,they've|n|вони|those people|||
+thing|things|n|річ, штука|object; matter|||
+think|thinks,thinking,thought|n|думати|to have an opinion|I think so.||
+this||n|цей, це|the one here|||
+those||n|ті|the ones there|||
+thread||n|нитка (думки)|line of thought|lose the thread — збитися з думки||
+three||n|три|3|||
+time|times|n|час; раз|hours and minutes; occasion|next time||
+tip|tips|n|порада; чайові|advice; extra money|||
+tired||n|втомлений|needing rest|||
+tiring||n|виснажливий|making you tired|||
+to||n|до, в; (частка інфінітива)|towards|go to work||
+toast||n|тост|toasted bread|||
+today||n|сьогодні|this day|||
+together||n|разом|with each other|||
+Tom||n|Том (ім'я)|a name|||
+tomorrow||n|завтра|the day after today|||
+tongue|tongues|n|язик|in your mouth|on the tip of my tongue||
+tonight||n|сьогодні ввечері|this evening|||
+too||n|теж; занадто|also; more than needed|too much||
+total||n|повний|complete|total chaos||
+totally||c|повністю, абсолютно|completely|||
+town|towns|n|місто, центр|small city; the centre|in town||
+traffic||n|рух, затори|cars on the road|||
+train|trains|n|потяг; тренуватися|railway vehicle; to practise|We train together.||
+travel|travels,travelled,traveled|n|подорожувати|to go to other places|||
+trip|trips|n|поїздка|journey|||
+try|tries,tried,trying|n|пробувати|to attempt|||
+twenty||n|двадцять|20|||
+twice||n|двічі|two times|||
+two||n|два|2|||
+type|typing,typed,types|n|друкувати; тип|to write on a keyboard; kind|||
+Ukraine||n|Україна|country|||
+unfortunately||n|на жаль|sadly|||
+uni|university|c|університет|university (casual)|||
+up||n|угору; «what are you up to?» — що робиш?|towards higher|What are you up to?||
+us||n|нас, нам|object of «we»|||
+use|uses,used|n|використовувати|to do something with|||
+usually||n|зазвичай|normally|||
+version|versions|n|версія|a form of something|||
+very||n|дуже|extremely|||
+visit|visits,visiting,visited|n|відвідувати; гостювати|to go and see|My family is visiting.||
+wait|waits,waited,waiting|n|чекати|to stay until|||
+walk|walks,walking,walked|n|ходити пішки|to go on foot|||
+want|wants,wanted|n|хотіти|to wish for|||
+was|wasn't|n|був (минулий час be)|past of «be»|||
+watch|watches,watched|n|дивитися (фільм, матч)|to look at for a while|||
+water||n|вода|liquid you drink|||
+way|ways|n|шлях, спосіб|road; method|on my way||
+we|we'll,we're,we've|n|ми|you and I|||
+weather||n|погода|rain, sun, etc.|||
+week|weeks|n|тиждень|seven days|||
+weekend|weekends|n|вихідні|Saturday and Sunday|at the weekend||
+welcome||n|ласкаво просимо; «you're welcome» — нема за що|greeting; reply to thanks|||
+well||f|ну; добре|introducing a reply; in a good way|Well, I'm not sure.|«Well…» на початку дає секунду подумати.|«Well…» buys you a second to think.
+were|weren't|n|були (минулий час be)|past of «be»|||
+what|what's|n|що, який|which thing|What's up?||
+when||n|коли|at what time|||
+where|where's|n|де, куди|in what place|||
+which||n|який, котрий|what one|||
+while||n|поки; деякий час|during; a period|for a while||
+who||n|хто|what person|||
+whole||n|цілий|complete|||
+why||n|чому|for what reason|||
+will|won't|n|(майбутній час) буду|future helper verb|||
+window|windows|n|вікно|glass in a wall|||
+with||n|з|together|||
+without||n|без|not having|||
+win|won,wins|n|вигравати|to be first|||
+word|words,word's|n|слово|unit of language|||
+work|works,worked,working|n|працювати; робота|to do a job; job|||
+worry|worries,worried|n|хвилюватися; турбота|to feel nervous|No worries!|«No worries» — «не переймайся, все ок».|«No worries» means it's fine.
+would|wouldn't|n|б (умовний спосіб)|conditional helper|I'd like…||
+wow||c|ого|sound of surprise|||
+yeah||c|ага, так|yes (casual)|||
+year|years|n|рік|12 months|||
+yes||n|так|positive answer|||
+yet||n|ще (не); уже (в питанні)|so far|not yet||
+you|you're,you've,you'll,you'd|n|ти, ви|the person you talk to|||
+your||n|твій, ваш|belonging to you|||
+yours||n|твій, ваш (без іменника)|belonging to you|||
+yourself||n|сам, себе (ти)|you (reflexive)|||

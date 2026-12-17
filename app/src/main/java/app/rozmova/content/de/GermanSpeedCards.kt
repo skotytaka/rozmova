@@ -1,0 +1,111 @@
+package app.rozmova.content.de
+
+import app.rozmova.content.SpeedCard
+import app.rozmova.content.line
+import app.rozmova.core.tr
+
+object GermanSpeedCards {
+
+    private val conclude = tr("Висновок", "Wrap it up")
+    private val switch = tr("Зміна теми", "Change the subject")
+    private val stuck = tr("Коли заклинило", "When you're stuck")
+    private val calm = tr("Зняти напругу", "Ease the tension")
+    private val agree = tr("Обережна згода", "Careful agreement")
+    private val refuse = tr("М'яка відмова", "Soft no")
+    private val ask = tr("Попросити", "Ask for something")
+    private val react = tr("Реакція", "React")
+    private val opinion = tr("Своя думка", "Your opinion")
+
+    val all: List<SpeedCard> = listOf(
+        SpeedCard(conclude,
+            line("Ein Freund fragt: „Gehen wir heute Abend aus, oder bleiben wir zu Hause?“", "Друг питає: «То йдемо сьогодні кудись чи лишаємося вдома?»", "A friend asks: “Are we going out tonight or staying at home?”"),
+            line("Na ja… ich bin ziemlich müde, also bleibe ich wohl lieber zu Hause.", "Ну… я досить втомлений, тож, мабуть, краще лишуся вдома.", "Well… I'm pretty tired, so I'd rather stay at home.")),
+        SpeedCard(switch,
+            line("Ihr habt den Kaffee ausgetrunken, und du willst fragen, ob dein Freund die Hausaufgabe schon gemacht hat.", "Ви допили каву, і ти хочеш спитати, чи друг уже зробив домашнє завдання.", "You've finished your coffee and want to ask if your friend has done the homework."),
+            line("Übrigens, hast du das Ding für morgen schon gemacht?", "До речі, ти вже зробив ту штуку на завтра?", "By the way, have you done that thing for tomorrow?")),
+        SpeedCard(stuck,
+            line("Du willst deine Meinung sagen, aber merkst, dass du anfängst zu stocken.", "Хочеш сказати свою думку, але відчуваєш, що починаєш запинатися.", "You want to give your opinion but notice you're starting to stumble."),
+            line("Also… ich sage es einfach: Ich finde, das macht Sinn.", "Ну… скажу просто: як на мене, це має сенс.", "Well… let me put it simply: I think it makes sense.")),
+        SpeedCard(calm,
+            line("Jemand entschuldigt sich, dass er zehn Minuten zu spät ist.", "Хтось вибачається, що запізнився на десять хвилин.", "Someone apologises for being ten minutes late."),
+            line("Kein Problem, alles gut!", "Нічого страшного, усе добре!", "No problem, all good!")),
+        SpeedCard(agree,
+            line("Dein Freund sagt, der neue Film ist der beste des Jahres. Er hat dir gefallen, aber nicht so sehr.", "Друг каже, що новий фільм — найкращий за рік. Тобі сподобався, але не настільки.", "Your friend says the new film is the best of the year. You liked it, but not that much."),
+            line("Ja, er war gut, aber der beste… weiß ich nicht.", "Так, він був гарний, але найкращий… не знаю.", "Yes, it was good, but the best… I don't know.")),
+        SpeedCard(refuse,
+            line("Ein Kollege bittet dich, heute wieder länger zu bleiben.", "Колега просить тебе сьогодні знову затриматися.", "A colleague asks you to stay late again today."),
+            line("Sorry, heute kann ich leider nicht. Vielleicht ein anderes Mal?", "Вибач, сьогодні, на жаль, не можу. Може, іншим разом?", "Sorry, I can't today. Maybe another time?")),
+        SpeedCard(ask,
+            line("Du brauchst einen Stift, und die Person neben dir hat zwei.", "Тобі потрібна ручка, а в людини поруч їх дві.", "You need a pen, and the person next to you has two."),
+            line("Entschuldigung, kann ich mir einen Stift leihen?", "Перепрошую, можна позичити ручку?", "Excuse me, could I borrow a pen?")),
+        SpeedCard(react,
+            line("Dein Freund erzählt dir, dass er den Job bekommen hat!", "Друг розповідає, що отримав роботу!", "Your friend tells you they've got the job!"),
+            line("Echt jetzt? Wie toll, herzlichen Glückwunsch!", "Серйозно? Як класно, щиро вітаю!", "Seriously? That's great, congratulations!")),
+        SpeedCard(opinion,
+            line("Jemand fragt, was du vom Homeoffice hältst.", "Хтось питає, що ти думаєш про роботу з дому.", "Someone asks what you think about working from home."),
+            line("Ehrlich gesagt mag ich es, aber manchmal fehlen mir die Leute.", "Чесно кажучи, мені подобається, але іноді бракує людей.", "To be honest, I like it, but sometimes I miss people.")),
+        SpeedCard(conclude,
+            line("Ihr diskutiert seit zehn Minuten, wo ihr essen wollt.", "Ви вже десять хвилин обговорюєте, де поїсти.", "You've been discussing where to eat for ten minutes."),
+            line("Okay, also gehen wir einfach Pizza essen.", "Гаразд, тоді просто ходімо на піцу.", "Okay, so let's just go for pizza.")),
+        SpeedCard(switch,
+            line("Das Gespräch über Fußball wird langweilig. Du willst übers Wochenende reden.", "Розмова про футбол стає нудною. Ти хочеш поговорити про вихідні.", "The football chat is getting boring. You want to talk about the weekend."),
+            line("Egal, was machst du am Wochenende?", "Хай там як, що робиш на вихідних?", "Anyway, what are you doing at the weekend?")),
+        SpeedCard(stuck,
+            line("Dir fällt der Name von einem Küchengerät nicht ein.", "Ти не можеш згадати назву кухонного приладу (холодильника).", "You can't remember the name of a kitchen appliance (the fridge)."),
+            line("Du weißt schon, das kalte Ding in der Küche… für Essen.", "Ну, та холодна штука на кухні… для їжі.", "You know, the cold thing in the kitchen… for food.")),
+        SpeedCard(calm,
+            line("Dein Freund hat Kaffee auf deinen Tisch verschüttet und entschuldigt sich sehr.", "Друг пролив каву на твій стіл і дуже перепрошує.", "Your friend spilled coffee on your table and is very sorry."),
+            line("Mach dir keine Sorgen, ist nur Kaffee.", "Не переймайся, це лише кава.", "Don't worry, it's just coffee.")),
+        SpeedCard(agree,
+            line("Deine Mitbewohnerin schlägt einen Putzplan vor. Gute Idee, aber du willst eine Änderung.", "Сусідка по квартирі пропонує графік прибирання. Ідея гарна, але ти хочеш одну зміну.", "Your flatmate suggests a cleaning rota. Good idea, but you want one change."),
+            line("Klingt gut, aber kann ich stattdessen die Küche machen?", "Звучить добре, але можна я візьму кухню натомість?", "Sounds good, but can I do the kitchen instead?")),
+        SpeedCard(refuse,
+            line("Ein Freund bietet dir noch ein Bier an, aber du hast genug.", "Друг пропонує тобі ще пиво, але тобі вже досить.", "A friend offers you another beer, but you've had enough."),
+            line("Nein danke, für heute reicht's.", "Ні, дякую, на сьогодні досить.", "No thanks, that's enough for today.")),
+        SpeedCard(ask,
+            line("Du hast nicht verstanden, was die Lehrerin gesagt hat.", "Ти не зрозумів, що сказала викладачка.", "You didn't understand what the teacher said."),
+            line("Entschuldigung, können Sie das bitte wiederholen?", "Перепрошую, можете, будь ласка, повторити?", "Excuse me, could you repeat that, please?")),
+        SpeedCard(react,
+            line("Dein Freund sagt, dass er nächsten Monat in eine andere Stadt zieht.", "Друг каже, що наступного місяця переїжджає в інше місто.", "Your friend says he's moving to another city next month."),
+            line("Echt? Oh, du wirst mir fehlen!", "Справді? Ох, я сумуватиму за тобою!", "Really? Oh, I'll miss you!")),
+        SpeedCard(opinion,
+            line("Jemand fragt, ob es besser ist, eine Wohnung zu mieten oder zu kaufen.", "Хтось питає, що краще: орендувати чи купити квартиру.", "Someone asks whether it's better to rent or buy a flat."),
+            line("Ich finde, es kommt darauf an, aber mieten ist erst mal einfacher.", "Як на мене, залежить, але поки що орендувати простіше.", "I think it depends, but renting is easier for now.")),
+        SpeedCard(conclude,
+            line("Das Meeting dauert zu lange, und du willst es beenden.", "Нарада затягнулася, і ти хочеш її завершити.", "The meeting is going on too long, and you want to end it."),
+            line("Also, im Grunde sind wir uns einig. Machen wir hier Schluss?", "Отже, по суті, ми згодні. Завершимо на цьому?", "So basically we agree. Shall we stop here?")),
+        SpeedCard(switch,
+            line("Dir fällt plötzlich ein, dass du nach der Reise deines Freundes fragen wolltest.", "Ти раптом згадуєш, що хотів спитати про поїздку друга.", "You suddenly remember you wanted to ask about your friend's trip."),
+            line("Ach, übrigens, wie war deine Reise?", "А, до речі, як пройшла твоя поїздка?", "Oh, by the way, how was your trip?")),
+        SpeedCard(stuck,
+            line("Du hast einen Satz angefangen und den Faden verloren.", "Ти почав речення і втратив думку.", "You started a sentence and lost the thread."),
+            line("Sorry, was wollte ich sagen? Ach ja, die Party.", "Вибач, що я хотів сказати? А, так, вечірка.", "Sorry, what was I going to say? Oh yes, the party.")),
+        SpeedCard(calm,
+            line("Ein Fremder rempelt dich an und entschuldigt sich.", "Незнайомець штовхнув тебе і перепрошує.", "A stranger bumps into you and apologises."),
+            line("Kein Problem, alles okay.", "Без проблем, усе гаразд.", "No problem, it's okay.")),
+        SpeedCard(agree,
+            line("Dein Freund sagt, die Stadt ist zu teuer. Du stimmst teilweise zu.", "Друг каже, що місто надто дороге. Ти частково згоден.", "Your friend says the city is too expensive. You partly agree."),
+            line("Na ja, schon, aber die Gehälter sind auch höher.", "Ну, таки так, але й зарплати вищі.", "Well, sort of, but salaries are higher too.")),
+        SpeedCard(refuse,
+            line("Jemand auf der Straße will dir etwas verkaufen.", "Хтось на вулиці хоче тобі щось продати.", "Someone on the street wants to sell you something."),
+            line("Nein danke, kein Interesse.", "Ні, дякую, не цікавить.", "No thanks, I'm not interested.")),
+        SpeedCard(ask,
+            line("Du bist im Supermarkt und findest die Milch nicht.", "Ти в супермаркеті й не можеш знайти молоко.", "You're in the supermarket and can't find the milk."),
+            line("Entschuldigung, wo finde ich die Milch?", "Перепрошую, де знайти молоко?", "Excuse me, where can I find the milk?")),
+        SpeedCard(react,
+            line("Dein Freund zeigt dir ein Foto von einem sehr süßen Hund.", "Друг показує тобі фото дуже милого собаки.", "Your friend shows you a photo of a very cute dog."),
+            line("Oh, wie süß! Ist das deiner?", "Ой, який милий! Це твій?", "Aww, how cute! Is it yours?")),
+        SpeedCard(opinion,
+            line("Jemand fragt, was am schwierigsten beim Deutschlernen ist.", "Хтось питає, що найважче у вивченні німецької.", "Someone asks what's hardest about learning German."),
+            line("Ehrlich gesagt die Artikel. Der, die, das… keine Ahnung!", "Чесно кажучи, артиклі. Der, die, das… гадки не маю!", "Honestly, the articles. Der, die, das… no idea!")),
+        SpeedCard(conclude,
+            line("Du hast alle Vor- und Nachteile eines neuen Jobs aufgezählt.", "Ти перелічив усі плюси й мінуси нової роботи.", "You've listed all the pros and cons of a new job."),
+            line("Also, alles in allem nehme ich ihn.", "Отже, загалом я погоджуюся.", "So all in all, I'll take it.")),
+        SpeedCard(react,
+            line("Dein Freund hat die Führerscheinprüfung wieder nicht bestanden.", "Друг знову не склав іспит на водійські права.", "Your friend failed the driving test again."),
+            line("Oh nein, schade. Nächstes Mal klappt es!", "Ой ні, шкода. Наступного разу вийде!", "Oh no, what a shame. Next time it'll work!")),
+        SpeedCard(ask,
+            line("Du bist bei einem Freund und willst das Fenster aufmachen.", "Ти в гостях у друга і хочеш відчинити вікно.", "You're at a friend's place and want to open the window."),
+            line("Darf ich das Fenster aufmachen?", "Можна я відчиню вікно?", "May I open the window?")),
+    )
+}

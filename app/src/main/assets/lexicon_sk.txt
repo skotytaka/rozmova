@@ -1,0 +1,663 @@
+# Slovak lexicon: lemma|forms|register|uk|en|example|note uk|note en
+# register: n neutral, c colloquial, s slang, f filler/linking word, o formal
+# forms are comma separated inflections that resolve to the lemma
+a||n|і / а|and|Ty a ja.||
+aby||n|щоб|so that, in order to|Poviem im to, aby sa neurazili.||
+aha||c|ага / зрозуміло|ah, I see|Aha, už viem!||
+ahoj||c|привіт / бувай|hi / bye|Ahoj, ako sa máš?|Нейтрально-дружнє, на «ти».|Friendly and informal.
+aj||n|і / теж / навіть|also, too, even|Aj ja to poznám.|«Aj ja» — «я теж».|«Aj ja» — «me too».
+ak||n|якщо|if|Ak môžeš, príď.||
+ako||n|як|how; like, as|Ako sa máš?||
+akože||s|ну типу / ніби як|like, kind of|Akože chápem to, ale…|Молодіжне «ну типу». Не зловживай в офіційній розмові.|Youth slang «like». Don't overuse it in formal settings.
+aktuálny|aktuálna|n|актуальний|current, topical|||
+aký|aké,akú,akými,aká|n|який|what kind of, which|Aké jedlo máš rád?||
+ale||n|але|but|Chcem, ale nemôžem.||
+alebo||n|або / чи|or|Dnes alebo zajtra?||
+aplikácia|aplikáciu|n|застосунок|app|||
+asi||n|мабуть / приблизно|probably; about|Asi pôjdem domov.|Рятівне слово, коли не впевнений на 100%.|The lifesaver when you're not 100% sure.
+atmosféra|atmosfére|n|атмосфера|atmosphere|||
+autobus|autobusom,autobusy|n|автобус|bus|||
+až||n|аж / лише / до|until; as much as; only|Až do rána.|«Nie až tak» — «не так уже й».|«Nie až tak» — «not that much».
+bar|baru|n|бар|bar|||
+baterka|baterky|c|батарейка|battery|Potrebujem nabiť baterky.|«Nabiť baterky» — «зарядитися енергією».|«Nabiť baterky» — «to recharge yourself».
+brať|beriem|n|брати|to take|Beriem!|«Beriem!» — «Я за!»|«Beriem!» — «I'm in!»
+bez||n|без|without|||
+bicykel|bicykli|n|велосипед|bicycle|||
+blahoželať|blahoželám|o|вітати|to congratulate|Srdečne blahoželám!||
+blízko||n|близько|near, close|||
+bod||n|пункт / слушна думка|point|To je dobrý bod.||
+bohužiaľ||n|на жаль|unfortunately|||
+byť|bol,bola,boli,bolo,bude,budem,budeme,budete,budeš,budú,som,je,sme,ste,sú,nebol,nebolo,nie je|n|бути|to be|Som v pohode.||
+bolieť|bolí|n|боліти|to hurt|To bolí.||
+bratislava|bratislave|n|Братислава|Bratislava|||
+brigáda|brigáde,brigádu|c|підробіток|side job, part-time job|Mám brigádu cez víkend.|Фальшивий друг: не «бригада», а підробіток.|False friend: it means a side job.
+bryndzový|bryndzové|n|з бринзою|with bryndza (sheep cheese)|bryndzové halušky||
+budík||n|будильник|alarm clock|||
+budúci|budúceho|n|наступний|next|do budúceho týždňa||
+buď||n|або… або|either|Buď káva, alebo čaj.||
+by||n|би (умовний спосіб)|would (conditional)|Išiel by som.||
+byt|byte|n|квартира|flat, apartment|||
+bunda|bundu|n|куртка|jacket|||
+bývať|býva,bývam,bývanie,bývate|n|жити, мешкати|to live (reside)|Kde bývaš?|«Bývanie» — житло.|«Bývanie» — housing.
+cappuccino||n|капучино|cappuccino|||
+celkom||c|досить / цілком|quite, pretty|Celkom v pohode.|Пом'якшує оцінку: «celkom fajn» — «досить непогано».|Softens a verdict: «celkom fajn» — «pretty good».
+celý||n|цілий|whole|||
+centrum|centre|n|центр|centre|||
+cesta|ceste,cestu|n|дорога / шлях|way, road, trip|Už som na ceste.||
+cestovať|cestuješ|n|подорожувати|to travel|||
+cez||n|через / протягом|through; during|cez víkend|«Cez deň» — вдень, «cez víkend» — на вихідних.|«Cez deň» — in the daytime, «cez víkend» — at the weekend.
+chalan|chalanovi|c|хлопець|guy, lad|||
+chaos||n|хаос|chaos|||
+chcieť|chce,chcel,chcem,chceš,chcú,nechce,nechcel,nechcem,nechceš|n|хотіти|to want|Nechce sa mi.|«Nechce sa mi» — «мені не хочеться».|«Nechce sa mi» — «I don't feel like it».
+chill||s|чил, відпочинок|chill|||
+chladno||n|прохолодно|chilly|||
+chlieb||n|хліб|bread|||
+chodiť|chodím,chodíš,choďte|n|ходити|to go (regularly), to walk|Chodím pešo.||
+chorý||n|хворий|sick, ill|||
+chuť||n|смак / бажання|taste; appetite, mood|Dobrú chuť!|«Mať chuť na…» — «мати бажання».|«Mať chuť na…» — «to feel like…».
+chvíľa|chvíľku,chvíľu|n|хвилина, мить|moment|o chvíľu||
+chápať|chápem|n|розуміти|to understand|Chápem.||
+chýbať||n|бракувати|to be missing|||
+cvičiť|zacvičiť|n|тренуватися|to exercise, work out|||
+cítiť|cítiš,necítim|n|відчувати|to feel|Necítim sa dobre.||
+dať|daj,dal,dá,dám,dáš,nedám,nedáme|n|дати; взяти собі|to give; to have (food, drink)|Dám si kávu.|«Dať si» — взяти собі їжу чи напій; «nedám to» — «не потягну».|«Dať si» — to have food or drink; «nedám to» — «I can't manage it».
+dariť sa|darí|n|вдаватися|to go well|Darí sa mi.|«Darí sa mi» — «у мене виходить».|«Darí sa mi» — «it's going well for me».
+dážď|dažďu|n|дощ|rain|||
+dáždnik||n|парасолька|umbrella|||
+dáta||n|дані|data|||
+dávať|dáva|n|давати|to give|To dáva zmysel.|«Dávať zmysel» — «мати сенс».|«Dávať zmysel» — «to make sense».
+debata||n|дискусія|debate, discussion|||
+dej||n|сюжет|plot|||
+deliť sa|delíme|n|ділитися|to share, split|||
+denný|denné|n|денний|daily|denné menu||
+desať||n|десять|ten|||
+detail|detaily|n|деталь|detail|||
+deň|dňa|n|день|day|Pekný deň!||
+diskutovať|diskutujete|n|обговорювати|to discuss|||
+dlho||n|довго|long (time)|Dlho sme sa nevideli.||
+dnes|dnešné|n|сьогодні|today|||
+do||n|до / в|to, into; until|do Tatier, do budúceho týždňa|Після «do» — родовий відмінок.|«Do» takes the genitive.
+dobre|dobrá,dobré,dobrú,dobrý|n|добре / добрий|good, well|Dobrý deň!||
+dohodnúť sa|dohodnuté,dohodnutí,dohodnúť|n|домовитися|to agree, arrange|Sme dohodnutí.||
+dokonalý|dokonalé|n|ідеальний|perfect|||
+doladiť||c|допрацювати|to fine-tune|||
+doma||n|вдома|at home|||
+dom|dome|n|будинок|house, building|||
+domov||n|додому|home (direction)|Idem domov.||
+dopiť|dopili|n|допити|to finish drinking|||
+doprava|dopravu|n|транспорт|transport, traffic|||
+dostať|dostala|n|отримати|to get, receive|||
+dostať sa|dostanem,dostávaš|n|дістатися|to get (somewhere)|Ako sa dostanem na stanicu?||
+dosť||n|досить / достатньо|enough; quite|Mám toho dosť.||
+dovidenia||o|до побачення|goodbye|||
+doľava||n|ліворуч|to the left|||
+drahý|drahé,drahší|n|дорогий|expensive; dear|||
+druhý|druhú|n|другий|second|||
+dva||n|два|two|||
+dvadsať||n|двадцять|twenty|||
+dôležitý|dôležitejší|n|важливий|important|||
+dúfať|dúfam|n|сподіватися|to hope|||
+električka|električkou|n|трамвай|tram|||
+energia|energie,energiu|n|енергія|energy|||
+espresso||n|еспресо|espresso|||
+euro|eurá|n|євро|euro|||
+ešte||n|ще|still, yet; more|Ešte nie.||
+fajn||c|класно / добре|fine, nice|To je fajn.|Дуже часте позитивне слово.|A very common upbeat word.
+fakt||c|справді / реально|really|Fakt?|Підсилює, як «реально».|An intensifier, like «really».
+fandiť|fandím,fandíš|c|вболівати|to root for|Fandím ti!||
+film|filmy|n|фільм|film, movie|||
+fontána|fontáne|n|фонтан|fountain|||
+fotka|fotku|n|фотка|photo|||
+fungovať|nefungujem|n|функціонувати|to work, function|||
+futbal||n|футбол|football|||
+fúha||c|ух / ого|whoa, phew|||
+gratulovať|gratulujem|n|вітати|to congratulate|Gratulujem!||
+gulášový|gulášovú|n|гуляшевий|goulash (adj.)|gulášová polievka||
+haha||c|хаха|haha|||
+halušky||n|галушки|halušky (dumplings)|bryndzové halušky||
+hej||c|так / ага|yeah|Hej, jasné.|Розмовне «так», частіше за «áno».|Casual «yes», more common than «áno».
+hladný||n|голодний|hungry|||
+hlava|hlave|n|голова|head|V hlave to mám jasné.||
+hlavne||n|головне / особливо|mainly, above all|||
+hlavný|hlavné,hlavnú|n|головний|main|hlavná stanica||
+hluk||n|шум|noise|||
+hlásiť|hlásil|n|повідомляти, заявляти|to report|||
+hm||c|хм|hm|||
+hneď||n|одразу|right away|||
+on|ho,mu,ich,im,nich,nimi,jej,nej,ona,oni|n|він / вона / вони|he / she / they|||
+hodinka|hodinku|n|годинка|an hour|na hodinku||
+hora|hory|n|гора|mountain|||
+hotovosť|hotovosti|n|готівка|cash|v hotovosti||
+hotový|hotovú|n|готовий|ready, done|||
+hovoriť|hovorí,hovoríme,hovoríte,hovoríš|n|говорити|to speak|Hovoríte po slovensky?||
+hrdina||n|герой|hero, main character|||
+hrnček||n|чашка, горнятко|mug|||
+hrozný|hrozné|n|жахливий|awful|||
+hrať|hrá,zahrať|n|грати|to play|||
+hudba|hudbu|n|музика|music|||
+hľadať|hľadám|n|шукати|to look for|||
+ísť|ide,idem,ideme,ideš,išiel,pôjdeš,pôjdem,nepôjdeme,choď|n|іти|to go|Idem domov.|«Ako ti ide…?» — «Як у тебе йде…?»|«Ako ti ide…?» — «How's … going?»
+improvizovať|improvizujem|n|імпровізувати|to improvise|||
+inak||f|до речі / а взагалі / інакше|by the way; otherwise|Inak, už si to videl?|Суперзв'язка: переводить тему («до речі») або згладжує думку.|A key linker: changes the topic («by the way») or softens a statement.
+iný|inom|n|інший|other, different|||
+ja|mňa,mne,ma,mi,mnou|n|я / мене / мені|I / me|||
+jasný|jasné|c|ясно / звісно|clear; sure|Jasné!|«Jasné!» — «Звісно!»|«Jasné!» — «Sure!»
+jeden|jedno,jednu,jedna|n|один|one|||
+jednoducho|jednoduchšie|n|просто|simply|||
+jedlo||n|їжа / страва|food, dish|||
+jesť|jedol,jem,zjesť,najesť|n|їсти|to eat|||
+jéj||c|ой / ох (захоплення)|aww|||
+k|ku|n|до / к|to, towards|||
+kam||n|куди|where (to)|||
+kamarát|kamarátka|n|друг / подруга|friend|||
+kamoš|kamošmi,kamošom|c|кореш / друг|mate, buddy|Idem von s kamošom.||
+kapustnica|kapustnicu|n|капустняк|cabbage soup|||
+karta|kartou|n|картка|card|||
+každý||n|кожен|every, each|||
+kde||n|де|where|||
+keby||n|якби|if (hypothetical)|Keby som mal čas…||
+kedy||n|коли (питання)|when (question)|||
+keď||n|коли / якщо|when; if|||
+kino||n|кіно|cinema|||
+klub|klubu,kluby|n|клуб|club|||
+kofola|kofolu|n|кофола (словацька кола)|Kofola (Slovak cola)|||
+kolega|kolegov,kolegyňa|n|колега|colleague|||
+koláč||n|пиріг|cake, pastry|||
+koniec|konca|n|кінець|end|do konca mesiaca||
+koncert||n|концерт|concert|||
+konkrétne||n|конкретно|specifically|||
+koľko||n|скільки|how much, how many|||
+krájaný||n|нарізаний|sliced|||
+krátky|krátke,krátkosti|n|короткий|short|v krátkosti — коротко||
+kto|komu,koho|n|хто|who|||
+ktorý||n|який / котрий|which|||
+kupovať|kupujem,kupujete|n|купувати|to buy|||
+kuchyňa|kuchyňu|n|кухня|kitchen|||
+kvôli||n|через / заради|because of, for the sake of|||
+káva|káve,kávu|n|кава|coffee|Ideme na kávu?||
+kúpiť|kúp,kúpim|n|купити|to buy|||
+lacný|lacnejšie,lacnejšom,lacnejší|n|дешевий|cheap|||
+lebo||n|бо|because|||
+len||n|лише / тільки / просто|only, just|Len trochu.|У розмові часто замінює м'яке «але».|In speech it often works as a soft «but».
+lepšie||n|краще|better|||
+lvov|lvova|n|Львів|Lviv|||
+lístok|lístky|n|квиток|ticket|||
+majte||n|майте (наказовий)|have (formal imperative)|Majte sa pekne!||
+makový||n|маковий|poppy-seed|||
+mať|mal,mali,mám,máme,máte,máš,nemám,nemáme,nemáš,má|n|мати|to have|Ako sa máš?|«Ako sa máš?» — «Як справи?»|«Ako sa máš?» — «How are you?»
+malý|malú|n|малий|small|||
+martin|martina|n|Мартін (ім'я)|Martin (name)|||
+medzi||n|між|between|||
+menej||n|менше|less, fewer|||
+meno||n|ім'я|name|||
+menu||n|меню|menu|denné menu||
+menší|menšie|n|менший|smaller|||
+mesiac|mesiaca|n|місяць|month; moon|||
+mesto|mesta,meste|n|місто|town, city|||
+meškať|meškajú,mešká,meškám|n|запізнюватися|to be late|Prepáč, meškám.||
+milý|milé|n|милий|kind, nice|||
+mimochodom||o|між іншим|incidentally (bookish)|||
+minúta|minút|n|хвилина|minute|||
+minulý||n|минулий|last, previous|minulý týždeň||
+mladý|mladých|n|молодий|young|||
+mlieko||n|молоко|milk|||
+mobil|mobily|c|мобільний|mobile phone|||
+môj|moje,môjho,mojom|n|мій|my|podľa môjho názoru||
+momentálne||n|наразі|at the moment|||
+možno|možné|n|можливо|maybe; possible|||
+musieť|musel,musím|n|мусити|to have to|||
+myslieť|myslel,myslím,myslíš|n|думати|to think|Myslím si, že…||
+myšlienka|myšlienkach|n|думка|thought|||
+môcť|mohli,mohol,môže,môžem,môžeme,môžete,môžeš,nemôžem,nemohli|n|могти|can, to be able to|Môžem?||
+na||n|на|on, at, to; for|||
+nabiť||n|зарядити|to charge|||
+nabudúce||n|наступного разу|next time|||
+nad||n|над|above, over|nad môj rozpočet||
+nahlas||n|вголос|aloud|||
+najlepšie||n|найкраще|best|||
+najmä||n|особливо|especially|||
+najradšej||n|найохочіше|most of all (prefer)|||
+najrýchlejšie||n|найшвидше|fastest|||
+najväčší||n|найбільший|biggest|||
+nakúpiť|nakúpim|n|скупитися|to do the shopping|||
+namiesto||n|замість|instead of|||
+naplánovaný|naplánované|n|запланований|planned|||
+napríklad||n|наприклад|for example|||
+napätý|napätá|n|напружений|tense|||
+napínavý||n|захопливий, напружений|gripping, exciting|||
+napísať|napíš,napíšem|n|написати|to write|Napíš mi.||
+naraz||n|одразу, водночас|at once|||
+narodeninový|narodeninovú|n|святковий (на день народження)|birthday (adj.)|||
+narovinu||c|прямо, чесно|straight, frankly|||
+nastaviť|nastavím|n|налаштувати, поставити|to set|||
+navrhovať|navrhuje|n|пропонувати|to suggest|||
+nazdar||c|здоров / привіт|hey, hi|Nazdar, čo nové?||
+nájsť|našiel|n|знайти|to find|||
+neboj||c|не бійся|don't worry|Neboj sa!||
+nech||n|хай|let, may|nech sa páči — прошу||
+nechať|nechajme|n|залишити|to leave, let|Nechajme to tak.||
+nedeľa|nedeľu|n|неділя|Sunday|||
+nediať sa|nedeje|c|нічого не відбувається|nothing is happening|Nič sa nedeje.|«Nič sa nedeje» — «Нічого страшного».|«Nič sa nedeje» — «It's no big deal».
+nejako||n|якось|somehow|||
+nejaký|nejaké|n|якийсь|some|||
+nenaťahovať|nenaťahujeme|c|не затягувати|not to drag out|||
+nepočuť|nepočul|n|не почути|not to hear|||
+neprísť|neprišiel|n|не прийти|not to come|||
+nervózny||n|нервовий|nervous|||
+nesedieť|nesedí|c|не підходити|not to suit|To mi nesedí.||
+nesledovať|nesledujem|n|не стежити|not to follow|||
+nespomenúť si|nespomeniem|n|не згадати|not to remember|||
+nestať sa|nestalo|n|не статися|not to happen|Nič sa nestalo.||
+nestihnúť|nestihnem|n|не встигнути|not to make it|||
+nestíhať|nestíham|c|не встигати|not to keep up|Prepáč, dnes fakt nestíham.|Топ-слово для студентів і роботи.|A top word for students and workers.
+nesúhlasiť|nesúhlasím|n|не погоджуватися|to disagree|||
+nesľúbiť|nesľubujem|n|не обіцяти|not to promise|||
+netreba||c|не треба|no need|||
+netušiť|netuším|c|гадки не мати|to have no idea|Netuším.||
+neupratovať|neupratuje|n|не прибирати|not to clean|||
+neuraziť sa|neurazili|n|не образитися|not to be offended|||
+nevadí||c|нічого страшного|never mind, no worries|Meškáš? Nevadí!|Миттєво заспокоює співрозмовника.|Instantly reassures the other person.
+nevidieť|nevideli|n|не бачити|not to see|||
+nevedieť|nevie,neviem,nevieme,nevieš|n|не знати|not to know|Neviem.||
+nevládať|nevládzeme|c|не мати сил|to have no strength left|||
+nevnímať|nevnímam|n|не сприймати|not to take in|||
+nevyjsť|nevyjde|n|не вийти|not to work out|||
+nezabudnúť|nezabudni|n|не забути|not to forget|||
+nezaspať|nezaspal|n|не заснути|not to fall asleep|||
+nie||n|ні / не|no, not|||
+niekam||n|кудись|somewhere (to)|||
+niekde||n|десь|somewhere|||
+niekedy||n|іноді / колись|sometimes; ever|||
+niekto|niekoho|n|хтось|someone|||
+niet||n|немає|there isn't|Niet za čo.|«Niet za čo» — «Нема за що».|«Niet za čo» — «You're welcome».
+niečo|niečom|n|щось|something|||
+nikto||n|ніхто|nobody|||
+nič||n|нічого|nothing|||
+no||c|ну|well|No, neviem…||
+noc|noci|n|ніч|night|||
+nový|novom,nového,novú|n|новий|new|||
+nudiť sa|nudím|n|нудьгувати|to be bored|||
+nádherný|nádherné|n|чудовий|beautiful|||
+nájom||n|оренда|rent|||
+námestie||n|площа|square|Hlavné námestie||
+nápad|nápadom|n|ідея|idea|||
+názor|názoru|n|думка / погляд|opinion|Mám vlastný názor.|Чоловічий рід: vlastný názor.|Masculine: vlastný názor.
+názov||n|назва|name, title|||
+o||n|о / про|about; at (time)|o siedmej||
+obchod|obchode,obchodnom,obchodu|n|магазин|shop|obchodné centrum — торговий центр||
+oba|obe,oboje|n|обидва|both|||
+obed|obedové|n|обід|lunch|||
+objednať|objednal|n|замовити|to order|||
+obmedziť||n|обмежити|to limit|||
+obyčajný|obyčajné|n|звичайний|ordinary, plain|||
+obávať sa|obávam|n|побоюватися|to worry|||
+občas||n|часом|now and then|||
+ochutnať|ochutnal|n|скуштувати|to taste|||
+od||n|від|from|Záleží od teba.||
+oddych||n|відпочинок|rest|||
+oddýchnuť||n|відпочити|to rest|||
+odkiaľ||n|звідки|where from|||
+odovzdať||n|здати|to hand in|||
+odporučiť|odporuč,odporúčam|n|радити|to recommend|||
+okraj|okraji|n|околиця, край|edge, outskirts|||
+opýtať sa|opýtam,opýtanie,opýtať,spýtajte|n|запитати|to ask|||
+oslava|oslavu|n|святкування|party, celebration|||
+ospravedlňovať sa|ospravedlňuje,ospravedlňujem|o|вибачатися|to apologise|||
+ostať|ostal,ostanem|n|залишитися|to stay|||
+ostávať|ostávam,ostávame|n|залишатися|to stay|||
+ostatní|ostatným|n|інші|the others|||
+otázka||n|питання|question|||
+ovocie||n|фрукти|fruit|||
+ozvať sa|ozval,ozvite|n|озватися|to get in touch|||
+parasolka||n|(укр.) парасолька|(Ukrainian) umbrella|||
+park|parkov|n|парк|park|||
+partia||c|компанія|group of friends|||
+pauza|pauzu|n|пауза, перерва|break|||
+pekne|pekný|n|гарно / гарний|nicely / nice|Ďakujem pekne.||
+peniaze|peniazmi|n|гроші|money|||
+peter||n|Петер (ім'я)|Peter (name)|||
+pešo||n|пішки|on foot|||
+piatok||n|п'ятниця|Friday|||
+piť|piješ,pitie|n|пити|to drink|na pitie — з напоїв||
+pivo||n|пиво|beer|||
+pizza|pizzu|n|піца|pizza|||
+platiť|platí,platíme,platíte,zaplatiť,zaplatíme|n|платити; бути в силі|to pay; to be valid|Platí!|«Platí!» — «Домовились!»|«Platí!» — «Deal!»
+plne||n|повністю|fully|||
+plán|pláne,plány|n|план|plan|||
+plánovať|plánujem,plánuješ|n|планувати|to plan|||
+po||n|по / після|after; along; in (a language)|po slovensky — словацькою||
+pochádzať|pochádzam|n|походити|to come from|||
+podniknúť||n|влаштувати, зробити|to undertake, do|||
+podobný|podobné,podobných|n|схожий|similar|||
+podľa||n|за / згідно з|according to|Podľa mňa…|«Podľa mňa» — «на мою думку».|«Podľa mňa» — «in my opinion».
+pohoda|pohode|c|спокій / все ок|ease, calm|Všetko je v pohode.|«V pohode» — найважливіша чилова відповідь: «усе гуд, без напруги».|«V pohode» — the key chill reply: «all good, no stress».
+pohyb||n|рух|movement, exercise|||
+pokoj|pokojne|n|спокій / спокійно|calm, peace; feel free|||
+pol||n|пів|half|o pol ôsmej — о 7:30|«Pol ôsmej» — пів на восьму (7:30).|«Pol ôsmej» — half past seven (7:30).
+polievka|polievku|n|суп|soup|||
+politika|politike|n|політика|politics|||
+polovica||n|половина|half|||
+polícia|polícii|n|поліція|police|||
+pomaly|pomalšie|n|повільно|slowly|||
+pomôcť|pomohli,pomohol,pomôžem,pomôžeš|n|допомогти|to help|||
+pomáhať|pomáha|n|допомагати|to help|||
+pondelok||n|понеділок|Monday|||
+ponúkať|ponúka|n|пропонувати|to offer|||
+poobede||n|після обіду|in the afternoon|||
+popri||n|поряд із / паралельно|alongside|popri škole||
+porada|poradu|n|нарада|meeting|||
+poriadok|poriadku|n|порядок|order|To je v poriadku.||
+poschodie|poschodí|n|поверх|floor, storey|||
+posedieť||c|посидіти|to sit for a while|||
+posilňovňa|posilňovne|n|тренажерний зал|gym|||
+posledný|poslednú|n|останній|last|na poslednú chvíľu||
+postupne||n|поступово|gradually|||
+posunúť||c|пересунути|to move, push back|||
+potom||n|потім|then, later|||
+potrebovať|potreboval,potrebovali,potrebujem,potrebuješ,nepotrebuješ|n|потребувати|to need|Potrebuješ pauzu.||
+používať|používaš|n|використовувати|to use|||
+povedať|povedal,povie,poviem,povieme|n|сказати|to say, tell|||
+povinný|povinné|n|обов'язковий|compulsory, a must|||
+pozerať|pozeráš|n|дивитися|to watch, look|||
+poznať|poznám|n|знати (когось, щось)|to know (be familiar)|To poznám.|«To poznám» — «Знайоме».|«To poznám» — «I know the feeling».
+poznámka|poznámku,poznámky|n|нотатка, зауваження|note, remark|||
+pozrieť|pozri,pozriem|n|подивитися|to look, have a look|||
+pozvať|pozývam|n|запрошувати, пригощати|to invite; to treat|Dnes pozývam ja.|«Pozývam» — «я пригощаю».|«Pozývam» — «it's on me».
+počasie|počasí|n|погода|weather|||
+počítať|počítate|n|розраховувати, рахувати|to count, expect|||
+počúvať|počúvaj,počúvam|n|слухати|to listen|Počúvaj…|«Počúvaj» на початку — «слухай».|«Počúvaj» at the start — «listen».
+poďme||c|ходімо|let's go|Poďme!||
+poslať|pošlem,pošli|n|надіслати|to send|||
+požičať||n|позичити|to lend, borrow|||
+pracovať|pracujem|n|працювати|to work|||
+priať|prajem|n|бажати|to wish|Prajem pekný deň.||
+pranie||n|прання|washing (laundry)|||
+prax|praxi|n|практика|practice|||
+pre||n|для|for|||
+pred||n|перед|before, in front of|||
+predavač||n|продавець|shop assistant|||
+premýšľať|premýšľali|n|розмірковувати|to think about|||
+prepáč|prepáčte|n|вибач / перепрошую|sorry, excuse me|Prepáč, meškám.|«Prepáč» — на «ти», «prepáčte» — на «ви».|«Prepáč» is informal, «prepáčte» formal.
+presne||n|точно|exactly|Presne tak!||
+presunúť|presunieme|n|перенести|to move, reschedule|||
+presťahovať sa|presťahoval|n|переїхати|to move house|||
+prečo||n|чому|why|||
+pri||n|біля / при|by, near; during|pri fontáne||
+približne||n|приблизно|approximately|||
+pridať sa|pridáme|n|приєднатися|to join|||
+priniesť|prinesiem|n|принести|to bring|||
+pripravený||n|готовий|ready, prepared|||
+problém|problémami|n|проблема|problem|||
+produkt|produktu|n|продукт|product|||
+projekt|projektu|n|проєкт|project|||
+proste||f|просто|simply, just|Proste som nestihol.|Знімає зайві виправдання: «ну просто так вийшло».|Cuts excuses short: «it just happened».
+prosiť|prosím|n|просити; будь ласка|to ask; please|Prosím si kávu.|«Prosím» — «будь ласка» і «прошу?» (перепитати).|«Prosím» — «please» and «pardon?».
+proti||n|проти|against|||
+práca|práce,prácu|n|робота|work, job|||
+práve||n|саме / якраз|exactly; just now|||
+prášok||n|порошок|powder|prášok na pranie||
+prísť|prídem,prídu|n|прийти|to come|||
+príklad|príklady|n|приклад|example|||
+príliš||n|занадто|too (much)|||
+príroda||n|природа|nature|||
+pes|psa|n|пес|dog|||
+pustiť|pustím|n|увімкнути, пустити|to put on, let go|||
+pár||n|пара / кілька|a couple, a few|o pár minút||
+páčiť sa|páči|n|подобатися|to like (please)|Páči sa mi to.||
+päť||n|п'ять|five|||
+pýtať sa|pýta,pýtajú|n|питати|to ask|||
+rad|rade|n|черга|queue|||
+radšej||n|краще / охочіше|rather|Radšej čaj.||
+reprezentácia|reprezentácii|n|збірна|national team|||
+reálny|reálne|n|реальний|real|||
+reštaurácia|reštaurácii|n|ресторан|restaurant|||
+režim|režime|n|режим|mode|||
+riešenie||n|рішення|solution|||
+riešiť|riešiš|c|розбиратися, вирішувати|to deal with, sort out|Nechcem to teraz riešiť.|Словаки кажуть «riešiť» про будь-які справи.|Slovaks «riešiť» any task, money or problem.
+robiť|robia,robí,robím,robíš|n|робити; працювати|to do; to work|Čo robíš?||
+rodičia||n|батьки|parents|||
+rovno||n|прямо|straight|||
+rozbiť|rozbil|n|розбити|to break|||
+rozdeliť|rozdelím|n|розподілити|to divide|||
+rozhodnúť sa|rozhodnúť,rozhodol|n|вирішити|to decide|||
+rozpis||n|графік|rota, schedule|||
+rozpočet||n|бюджет|budget|||
+rozprávanie|rozprávaní|n|розмова, мовлення|talking|||
+rozprávať sa|rozprávate|n|розмовляти|to talk|||
+rozumieť|rozumiem,nerozumel,nerozumieš|n|розуміти|to understand|Rozumiem.||
+rozumne|rozumné|n|розумно|sensibly|||
+rožok|rožky|n|рогалик (булочка)|bread roll|||
+ruka|ruke|n|рука|hand|po ruke — під рукою||
+rád||n|радий; охоче|glad; gladly|Rád by som…|«Rád by som» — «я б охоче».|«Rád by som» — «I'd like to».
+ráno|rána|n|ранок / зранку|morning|do rána — до ранку||
+rýchlo||n|швидко|quickly|||
+s|so|n|з|with|so mnou — зі мною||
+sa||n|-ся / себе|-self (reflexive)|Ako sa máš?|Ставиться на друге місце в реченні.|Goes in the second position of the clause.
+sám|samému|n|сам|alone|||
+sebe|seba|n|себе|oneself|||
+semafor|semafore|n|світлофор|traffic lights|||
+seriál||n|серіал|TV series|||
+si||n|собі; ти є|to oneself; you are|Dám si kávu.|«Si» — і «собі», і «ти є»: Si v pohode? — Ти в порядку?|«Si» is both «oneself» and «you are»: Si v pohode? — Are you OK?
+siedmy|siedmej|n|сьомий|seventh|o siedmej — о сьомій||
+silný|silné,síl,sila|n|сильний; міцний|strong|||
+situácia|situácie|n|ситуація|situation|||
+skoro||n|рано / майже|early; almost|||
+skupina||n|група|group|||
+skôr||n|раніше / швидше|earlier; rather|skôr nie — скоріше ні||
+skúsiť|skúsim,skúste,skúšal,vyskúšam|n|спробувати|to try|||
+skúška|skúškou,skúšku,skúšky|n|іспит|exam|Zajtra mám skúšku.||
+sledovať|sledujem,sleduješ|n|стежити|to follow, watch|||
+slovan||n|«Слован» (футбольний клуб)|Slovan (football club)|||
+slovensky|slovensku,slovenské,slovenský,slovenčina|n|словацький / словацькою|Slovak|po slovensky||
+slovo|slov|n|слово|word|||
+snežiť||n|сніжити|to snow|||
+sobota|sobotu|n|субота|Saturday|||
+spanie|spaním|n|сон|sleep|pred spaním — перед сном||
+spať||n|спати|to sleep|||
+spokojný||n|задоволений|satisfied|||
+spolu||n|разом|together|||
+spolubývajúci|spolubývajúcim,spolubývajúcimi|n|сусід по квартирі|flatmate|||
+spomenúť|spomínal|n|згадати|to mention|||
+spracovať||n|опрацювати|to work through|||
+spraviť||n|зробити|to do, make|||
+srdečne||n|щиро|cordially|||
+stanica|stanici,stanicu|n|вокзал / станція|station|||
+starosť|starosti|n|клопіт|care, worry|mať na starosti — відповідати за||
+starý||n|старий|old|||
+stačiť|stačí|n|вистачати|to be enough|To stačí.||
+stihnúť|stihnem,stihnete,stihol|n|встигнути|to make it in time|||
+stáť|stojí,stojím|n|коштувати; стояти|to cost; to stand|Koľko to stojí?||
+strana|strany|n|сторона|side|||
+stratene||n|розгублено|lost (looking)|||
+stratiť sa|stratíte|n|загубитися|to get lost|||
+streda|stredu|n|середа|Wednesday|||
+stretnúť sa|stretneme,stretnúť|n|зустрітися|to meet|||
+stretnutie||n|зустріч|meeting|||
+stále||n|постійно / все ще|always; still|||
+super||c|супер|great|||
+sused|suseda|n|сусід|neighbour|||
+svoj|svojho,svojom|n|свій|one's own|||
+syr||n|сир|cheese|vyprážaný syr||
+súhlasiť|súhlasím,súhlasíš|n|погоджуватися|to agree|||
+sústrediť sa|sústredíš|n|зосередитися|to focus|||
+sťahovať sa||n|переїжджати|to move house|||
+tak||n|так / то / отже|so, then; like that|Tak teda ideme?||
+taký|taká,také|n|такий|such|||
+tam||n|там|there|||
+tatry|tatier,tatrách|n|Татри|the Tatras|||
+ty|tebou,ti,ťa,teba|n|ти / тобі / тебе|you|||
+teda||f|ну то / значить / отже|so, then, I mean|Tak teda ideme?|Підштовхує до рішення або підсумовує.|Nudges toward a decision or sums up.
+telefón||n|телефон|phone|||
+ten|to,toho,tom,tomu,toto,tá,táto,tú,túto,tým,tie,tí|n|той / це|that, this|||
+tentoraz||n|цього разу|this time|||
+teraz||n|зараз|now|||
+termín|termíne,termínu|n|термін, дедлайн|deadline; date|||
+tešiť sa|teší,teším|n|радіти, чекати з нетерпінням|to look forward; to be glad|Teší ma.|«Teší ma» — «Приємно познайомитися».|«Teší ma» — «Nice to meet you».
+tiež||n|теж|also, too|||
+tip||n|порада|tip|||
+trochu||n|трохи|a bit|||
+treba||n|треба|it's necessary|||
+tretí|treťom|n|третій|third|||
+trpezlivosť||n|терпіння|patience|||
+tráviť|trávime|n|проводити (час)|to spend (time)|||
+tvoj||n|твій|your|||
+tvrdiť|tvrdí|n|стверджувати|to claim|||
+téma|tému|n|тема|topic|||
+tu||n|тут|here|||
+týždeň|týždňa|n|тиждень|week|||
+u||n|у / біля|at (someone's)|u mňa — у мене||
+ukazovať|ukazuje|n|показувати|to show|||
+ukradnúť|ukradli|n|вкрасти|to steal|||
+ukrajinsky|ukrajiny,ukrajina|n|українська / Україна|Ukrainian / Ukraine|po ukrajinsky||
+ukázať||n|показати|to show|||
+unavený||n|втомлений|tired|Som dnes dosť unavený.||
+upratovanie|upratuje|n|прибирання|cleaning|||
+určite||n|напевно, точно|definitely|||
+uvidieť|uvidíme|n|побачити|to see|Uvidíme.|«Uvidíme» знімає тиск ухвалювати рішення зараз.|«Uvidíme» takes the pressure off deciding now.
+učenie|učení|n|навчання|studying|||
+učiteľ||n|учитель, викладач|teacher|||
+učiť sa|učím,učíš|n|вчитися|to learn, study|||
+ujsť|ušiel|n|утекти; пропустити (транспорт)|to escape; to miss (a bus)|Ušiel mi autobus.|«Ušiel mi autobus» — «Я спізнився на автобус».|«Ušiel mi autobus» — «I missed the bus».
+už||n|уже|already|||
+v|vo|n|в / у|in|||
+variť|varím,varíš|n|варити, готувати|to cook|||
+vbehnúť|vbehlo|c|з'явитися несподівано|to come up (unexpectedly)|Niečo mi do toho vbehlo.||
+vec|veci|n|річ / справа|thing|||
+vedieť|viem|n|знати; вміти|to know; can|Viem.||
+večer||n|вечір / ввечері|evening|||
+večný|večná|n|вічний|eternal|||
+veľa||n|багато|a lot|||
+veľký|veľké,veľkú,väčšie|n|великий|big|||
+veľmi||n|дуже|very|||
+viac||n|більше|more|||
+vianoce||n|Різдво|Christmas|||
+vidieť|videla,vidím,vidíš|n|бачити|to see|||
+viedeň|viedne|n|Відень|Vienna|||
+veriť|verím|n|вірити|to believe|||
+vitajte||n|ласкаво просимо|welcome|||
+vlastne||f|власне / насправді|actually|Vlastne máš pravdu.|М'яко коригує думку на ходу, без конфлікту.|Gently corrects your thought mid-sentence.
+vlastný||n|власний|own|vlastný názor||
+vlk||n|вовк|wolf|||
+voda|vodu|n|вода|water|||
+volať sa|volal,volá|n|зватися; кликати|to be called; to call|Ako sa voláš?||
+von||n|надвір / назовні|out, outside|ísť von — піти гуляти||
+vonku||n|надворі|outside|||
+voľno||n|вихідний, вільний час|time off|||
+vrátiť sa|vrátiť|n|повернутися|to return|||
+vy|vám,vás|n|ви / вам / вас|you (plural, formal)|||
+vybehnúť||c|вибратися, вискочити|to pop out|||
+vyberať|vyberám|n|обирати|to choose|||
+vybrať|vybrali,vybrané|n|вибрати|to choose|||
+vyhovovať|vyhovovalo,vyhovuje|n|підходити|to suit|||
+vypadnúť|vypadlo|c|випасти; вилетіти з голови|to fall out; to slip one's mind|Vypadlo mi to slovo.||
+vypnúť||n|вимкнути|to switch off|||
+vyprážaný||n|смажений у фритюрі|deep-fried|vyprážaný syr||
+vyraziť|vyrazil|c|вирушити|to set off|||
+vysvetľovať|vysvetľuješ|n|пояснювати|to explain|||
+vytiahnuť||n|витягнути|to pull out|||
+vyzerať|vyzeráte,vyzeráš|n|виглядати|to look (appear)|Vyzeráš unavene.||
+vyšťavený||s|вичавлений|drained, exhausted|||
+väčšinou||n|здебільшого|mostly|||
+víkend|víkendový|n|вихідні|weekend|||
+výborne||n|чудово|excellent|||
+výlet||n|прогулянка, поїздка|trip, outing|||
+výplata|výplaty|n|зарплата|pay, salary|||
+výsledok||n|результат|result|||
+včas||n|вчасно|on time|||
+včera||n|учора|yesterday|||
+vďaka||c|дякую|thanks|Vďaka!||
+vŕtačka|vŕtačku|n|дриль|drill|||
+však||n|адже / правда ж|after all; right?|Si nový, však?||
+všetci|všetko|n|усі / все|everyone / everything|||
+vždy||n|завжди|always|||
+wau||c|вау|wow|||
+z|zo|n|з / із|from, of|zo Lvova||
+za||n|за|for; behind; in (time)|||
+zabudnúť|zabudol|n|забути|to forget|||
+zajtra||n|завтра|tomorrow|||
+zapísať|zapíšem|n|записати|to write down|||
+zasekávať sa|zasekávam,zasekávať|c|запинатися, зависати|to get stuck|Občas sa pri reči zasekávam.|Коли думка є, а слово застрягло.|When the thought is there but the word gets stuck.
+zaslúžiť si|zaslúžiš|n|заслужити|to deserve|||
+zaspať|zaspal|n|заснути; проспати|to fall asleep; to oversleep|||
+zastaviť sa|zastavím|n|зупинитися|to stop|||
+zastúpiť|zastúpi|n|замінити|to stand in for|||
+zatiaľ||n|поки що|so far, for now|||
+zaujímať|zaujíma|n|цікавити|to interest|||
+zaujímavý|zaujímavé|n|цікавий|interesting|||
+zazvoniť|zazvoňte|n|подзвонити (у двері)|to ring|||
+začiatok||n|початок|beginning|||
+začať|začnem,začneme|n|почати|to start|||
+začínať|začínaš|n|починати|to begin|||
+zeleň|zelene|n|зелень|greenery|||
+zima|zime,zimnú|n|зима; холодно|winter; cold|Je zima.|«Je zima» — «холодно».|«Je zima» — «it's cold».
+zlatý||c|золотий; милий|golden; sweet, adorable|Si zlatý!||
+zmeniť|zmenil,zmení|n|змінити|to change|||
+zmysel||n|сенс|sense|To dáva zmysel.||
+znamenať|znamená|n|означати|to mean|||
+znieť|znie|n|звучати|to sound|To znie dobre.||
+znova||n|знову|again|||
+zobrať|zober,zoberie|n|взяти|to take|||
+zopakovať|zopakoval|n|повторити|to repeat|||
+zvládať|zvládam,zvládaš|n|справлятися|to cope|||
+zvládnuť|zvládnem,zvládneš|n|впоратися|to manage|Zvládneš to!||
+zvlášť||n|окремо|separately|||
+základ||n|основа|basis|||
+záležať|záleží|n|залежати|to depend|Záleží od situácie.||
+zápas||n|матч|match|||
+zápcha||n|затор|traffic jam|||
+áno||n|так|yes|||
+auto|áut|n|авто|car|||
+ôsmy|ôsmej|n|восьмий|eighth|o ôsmej — о восьмій||
+úloha|úlohu|n|завдання|task, homework|||
+úmyselný|úmyselné|n|навмисний|intentional|||
+úplne||n|повністю|completely|Úplne v pohode.||
+úprimne||n|чесно кажучи|honestly|||
+úspech|úspechov|n|успіх|success|||
+úsporný|úspornom|n|економний|economical|||
+účet||n|рахунок|bill|Prosím si účet.||
+čaj||n|чай|tea|||
+čakať|čaká|n|чекати|to wait|||
+čas|času|n|час|time|||
+časť|časti|n|частина|part|||
+čau||c|привіт / бувай|hi / bye|Čau, ako sa máš?|З друзями, одногрупниками, у чатах.|With friends and classmates, in chats.
+čauko||c|привітик|hiya|Čauko!||
+čerstvý|čerstvé|n|свіжий|fresh|||
+či||n|чи|whether, or|||
+čiže||f|тобто / отже|so, that is|Prší, čiže ostávame doma.|Коли пояснюєш простіше або робиш висновок.|For explaining more simply or drawing a conclusion.
+čo|čom|n|що|what|Čo robíš?||
+ďakovať|ďakujem|n|дякувати|to thank|Ďakujem pekne.||
+ďalší||n|наступний / ще один|next, another|||
+ľahký|ľahká|n|легкий|easy, light|||
+ľutovať|ľutujem|n|шкодувати; співчувати|to feel sorry|||
+šiesty|šiestej|n|шостий|sixth|o šiestej — о шостій||
+škola|škole,školy|n|школа; навчання|school|||
+študovať|študujem|n|навчатися|to study|||
+štúdium||n|навчання|studies|||
+štyri||n|чотири|four|||
+šťastie|šťastia|n|щастя; удача|luck, happiness|Veľa šťastia!||
+šťastný|šťastnú|n|щасливий|happy|Šťastnú cestu!||
+ťažký|ťažká|n|важкий|hard, heavy|||
+že||n|що (сполучник)|that (conjunction)|Myslím, že…||
+želať|želáte|o|бажати|to wish|Čo si želáte?||
+žiadny||n|жодний|no, none|žiadny problém||
+život||n|життя|life|||
+sedieť|sedí|c|сидіти; підходити|to sit; to suit|To mi sedí.|«To mi sedí» — «мені підходить».|«To mi sedí» — «that suits me».
+stať sa|stalo|n|статися|to happen|Čo sa stalo?||
+aspoň||n|хоча б|at least|Skús aspoň jednu vetu.||
+celý|celá,celé,celú,celého,celom|n|цілий|whole|celú vetu||
+dlhý|dlhá,dlhé,dlhú,dlhej|n|довгий|long|dlhé vety||
+domáci|domáca,domáce|n|домашній|home, homemade|domáci chlieb||
+krátky|krátka,krátke,kratšie,kratší,kratšia|n|короткий; коротший|short; shorter|niečo kratšie||
+najprv||n|спершу|first|Najprv si oddýchnem.||
+naposledy||n|востаннє|last time|Čo ťa naposledy potešilo?||
+nízky|nízka,nízke,nízkej,nízkou|n|низький|low|pri nízkej energii||
+potešiť|potešilo,potešil,potešila,poteší|n|порадувати|to please, to make happy|To ma potešilo.||
+prirodzene||n|природно|naturally|Znie to prirodzene.||
+prvý|prvá,prvé,prvú,prvého|n|перший|first|prvé slovo||
+rozmýšľanie|rozmýšľania|n|роздуми|thinking|bez rozmýšľania||
+sadnúť|sadla,sadol,sadne|c|підійти, сісти (про слово)|to fit, to sit|Spojka ti sadla.||
+skúsiť|skús,skúsim,skúsiš,skúsil|n|спробувати|to try|Skús to povedať.||
+spojka|spojky,spojku|n|сполучник, слово-зв'язка|linking word|||
+stávať|stáva,stávajú|n|траплятися (часто)|to happen (often)|To sa mi stáva.||
+takto||n|отак|like this|||
+veta|vety,vetu,viet,vetou|n|речення|sentence|||

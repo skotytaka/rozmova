@@ -1,0 +1,582 @@
+# German lexicon: lemma|forms|register|uk|en|example|note uk|note en
+# register: n neutral, c colloquial, s slang, f filler/linking word, o formal
+# nouns keep their capital letter; forms are comma separated inflections that resolve to the lemma
+ab||n|з, від; геть|from; off|ab Montag||
+Abend|Abende|n|вечір|evening|heute Abend||
+abends||n|увечері|in the evening|||
+aber||n|але|but|Ja, aber…|«Ein Aber» — «одне але».|«Ein Aber» is «a but».
+abgemacht||c|домовились!|deal!|Abgemacht!||
+Absicht|Absichten|n|намір|intention|||
+abschalten|schalte,schaltest,schaltet|c|відключитися, перестати думати|to switch off|Ich schalte mal ab.||
+ach||c|ах, ох|oh|Ach so!|«Ach so» — «а, ось воно що».|«Ach so» means «oh, I see».
+acht||n|вісім|eight|um acht||
+Ahnung|Ahnungen|n|уявлення, здогад|idea, clue|Keine Ahnung!|«Keine Ahnung» — «гадки не маю».|«Keine Ahnung» means «no idea».
+Akku|Akkus|c|акумулятор, батарейка|battery|Akkus aufladen||
+all|alle,allem,allen,aller,alles|n|усі, все|all, everything|Alles gut!|«Alles gut» — «все добре», на всі випадки.|«Alles gut» means all good.
+allein||n|сам, наодинці|alone|Ich wohne allein.||
+als||n|ніж; як; коли|than; as; when|besser als||
+also||f|отже, ну, тож|so, well|Also, ich finde…|Не «також»! «Also» — «отже, ну». «Також» — «auch».|Not «also»! It means «so, well». «Also» in English is «auch».
+am||n|у, на (an dem)|at the, on the|am Wochenende||
+an||n|біля, на, о|at, on|an der Uni||
+ander|andere,anderen,anderer,anderes|n|інший|other|ein anderes Mal||
+anders||n|інакше|differently|Ich sehe das anders.||
+anfangen|fange,fängst,fängt,anfängst,angefangen|n|починати|to start|||
+Anmerkung|Anmerkungen|n|зауваження|remark|||
+ans||n|до, на (an das)|to the|ans Meer||
+anstrengend||n|виснажливий|tiring|||
+Apfelschorle||n|яблучний шорле (сік з газованою водою)|apple spritzer|||
+App|Apps|n|застосунок|app|||
+Arbeit||n|робота|work|zur Arbeit||
+arbeiten|arbeite,arbeitest,arbeitet|n|працювати|to work|||
+Artikel||n|артикль; стаття|article|der, die, das||
+auch||n|також, теж|also, too|Ich auch.|«Також» німецькою — «auch», а не «also».|«Also» in English is «auch» in German.
+auf||n|на; в|on; at|auf jeden Fall||
+aufladen||n|заряджати|to recharge|||
+aufmachen|mache auf,aufmacht|n|відчиняти|to open|||
+aufzählen|aufgezählt|n|перелічувати|to list|||
+aus||n|з (звідки); вимкнений|from, out of|aus der Ukraine||
+ausgehen|ausgehst,auszugehen|n|піти розважитися|to go out|||
+austrinken|ausgetrunken|n|допити|to finish a drink|||
+ausruhen||n|відпочити|to rest|||
+Bahnhof|Bahnhöfe|n|вокзал|station|||
+bald||n|скоро|soon|Bis bald!||
+Bank|Banken|n|банк; лавка|bank; bench|||
+bar||n|готівкою|in cash|bar zahlen||
+Bar|Bars|n|бар|bar|||
+bauen||n|будувати, створювати|to build|||
+bedeuten|bedeutet|n|означати|to mean|Was bedeutet das?||
+beenden||n|завершувати|to end|||
+bei|beim|n|у, біля, при|at, with|bei mir||
+Beispiel|Beispiele|n|приклад|example|zum Beispiel||
+bekommen|bekomme,bekommst,bekommt|n|отримувати (не «ставати»!)|to get, to receive|den Job bekommen|«Bekommen» — «отримати», а не «become».|«Bekommen» means «to get», not «to become».
+benutzen|benutzt|n|користуватися|to use|||
+Berg|Berge,Bergen|n|гора|mountain|in die Berge||
+Bescheid||n|звістка; «Bescheid sagen» — дати знати|word, notice|Ich sage dir Bescheid.||
+besonder|besondere,Besonderes,besonderes|n|особливий|special|nichts Besonderes||
+besser||n|краще|better|||
+bestehen|bestanden|n|скласти (іспит)|to pass|||
+beste|besten,bester|n|найкращий|best|||
+bestellen|bestelle,bestellst,bestellt|n|замовляти|to order|||
+Besuch||n|візит, гості|visit|zu Besuch kommen||
+bieten|bietet|n|пропонувати|to offer|||
+Bier|Biere|n|пиво|beer|||
+bis||n|до|until|Bis dann!||
+bisschen||c|трохи|a bit|ein bisschen||
+bitte||n|будь ласка|please|||
+bitten|bittet|n|просити|to ask (for)|||
+bleiben|bleibe,bleibst,bleibt|n|залишатися|to stay|zu Hause bleiben||
+boah||c|ого|wow|||
+Borschtsch||n|борщ|borscht|||
+brauchen|brauche,brauchst,braucht,bräuchtest,gebraucht|n|потребувати|to need|||
+Brot|Brote|n|хліб|bread|||
+Brötchen||n|булочка|bread roll|||
+Brunnen||n|фонтан, колодязь|fountain|||
+Bus|Busse|n|автобус|bus|mit dem Bus||
+Café|Cafés|n|кафе|café|||
+Cappuccino||n|капучино|cappuccino|||
+Chaos||n|хаос|chaos|||
+chillen|chillst,chillt|s|відпочивати, тусуватися|to chill|||
+Club|Clubs|n|клуб|club|||
+cool||c|класно|cool|||
+da||n|там, тут; оскільки|there; since|Ich bin gleich da.||
+dabei||n|при цьому; «dabei sein» — бути за, приєднатися|with it|Sie ist immer dabei.||
+dachte||n|думав (від denken)|thought|||
+dafür||n|для цього|for it|||
+Dank||n|дяка|thanks|Vielen Dank!||
+danke||n|дякую|thanks|||
+dann||n|тоді, потім|then|Bis dann!||
+daran||n|за це, до цього|to it|sich daran halten||
+darauf||n|на це|on it|Kommt darauf an.|«Es kommt darauf an» — «залежить».|«Es kommt darauf an» means «it depends».
+dürfen|darf,darfst,dürfen|n|могти (мати дозвіл)|may, to be allowed|Darf ich…?||
+das||n|це; (артикль середнього роду)|the; that|||
+dass||n|що (сполучник)|that|||
+dauern|dauert|n|тривати|to take (time)|||
+dazwischenkommen|dazwischengekommen|n|завадити, виникнути|to come up|Es ist etwas dazwischengekommen.||
+dein|deine,deinem,deinen,deiner,deines|n|твій|your|||
+denken|denkst,denkt|n|думати|to think|||
+der|dem,den,des|n|(артикль чоловічого роду)|the|||
+deshalb||n|тому|so, therefore|||
+deswegen||n|через це|because of that|||
+Deutsch||n|німецька мова|German|Ich lerne Deutsch.||
+deutsch|deutsche,deutschen|n|німецький|German|||
+Deutschlernen||n|вивчення німецької|learning German|||
+dich||n|тебе|you|||
+die||n|(артикль жіночого роду / множини)|the|||
+dies|dieses,diese,dieser,diesen|n|цей|this|||
+Ding|Dinge|c|річ, штука|thing|Das ist nicht mein Ding.||
+dir||n|тобі|to you|||
+diskutieren|diskutiert|n|обговорювати|to discuss|||
+doch||n|таки; ну ж|after all; yes (contradicting)|||
+dort||n|там|there|||
+drauf||c|на це (darauf)|on it|||
+drei||n|три|three|||
+du||n|ти|you (informal)|||
+echt||c|справді, реально|really|Echt jetzt?||
+egal||f|байдуже; хай там як|doesn't matter; anyway|Egal!|«Egal» — «байдуже» або «хай там як», щоб змінити тему.|«Egal» means «whatever» or «anyway».
+eher||n|радше|rather|||
+ehrlich||n|чесно; «ehrlich gesagt» — чесно кажучи|honest; to be honest|Ehrlich gesagt…||
+Ei|Eier|n|яйце|egg|||
+eigentlich||f|власне, насправді|actually|Eigentlich ja.|Головне слово-зв'язка: м'яко уточнює думку.|Key linking word that softens what you say.
+eilig||n|терміновий; «es eilig haben» — поспішати|urgent; to be in a hurry|||
+ein|eine,einem,einen,einer,eines|n|один; (неозначений артикль)|a, one|||
+einfach|einfache,einfachen,einfacher|n|просто, простий|simple, just|||
+einig||n|згодні|in agreement|Wir sind uns einig.||
+Einheimische|Einheimischer,Einheimischen|n|місцевий житель|local|||
+einkaufen||n|робити покупки|to go shopping|||
+einladen|lade ein,lade|n|запрошувати; пригощати|to invite; to treat|Ich lade dich ein.||
+einmal||n|один раз|once|einmal pro Woche||
+einziehen|eingezogen|n|в'їхати (в житло)|to move in|||
+Energie||n|енергія|energy|||
+Entscheidung|Entscheidungen|n|рішення|decision|||
+entscheiden|entschieden|n|вирішувати|to decide|||
+entschuldigen|entschuldigt|n|вибачатися|to apologise|||
+Entschuldigung||n|перепрошую; вибачення|excuse me; apology|Entschuldigung, wo ist…?||
+entweder||n|або (entweder … oder)|either|||
+er|ihn,ihm|n|він; його, йому|he; him|||
+Erfolg||n|успіх|success|Viel Erfolg!||
+erst|erste,ersten,erster|n|перший; спершу|first|erst mal||
+erzählen|erzählt|n|розповідати|to tell|||
+es||n|воно|it|||
+Kaffee||n|кава|coffee|einen Kaffee trinken||
+Espresso||n|еспресо|espresso|||
+essen|esse,isst|n|їсти|to eat|||
+etwa||n|приблизно|about|||
+etwas||n|щось; трохи|something; a bit|||
+euch||n|вас (ви — друзі)|you (plural)|||
+Euro||n|євро|euro|||
+Faden||n|нитка|thread|den Faden verlieren — збитися з думки||
+fahren|fahre,fährst,fährt|n|їхати|to go (by vehicle), to drive|||
+Fall|Fälle|n|випадок|case|auf jeden Fall — однозначно||
+fallen|fällt|n|падати; «mir fällt ein» — мені спадає на думку|to fall|Mir fällt das Wort nicht ein.||
+Familie||n|родина|family|||
+Fan|Fans|n|вболівальник|fan|||
+fast||n|майже|almost|Ich bin fast fertig.|Не «швидко»!|Not «fast»! It means «almost».
+fehlen||n|бракувати|to be missing|Du fehlst mir.||
+Fenster||n|вікно|window|||
+fertig||c|готовий; виснажений|ready; exhausted|Ich bin fertig.||
+Film|Filme|n|фільм|film|||
+finden|finde,findest,findet|n|знаходити; вважати|to find; to think|Ich finde…||
+Fitnessstudio||n|спортзал|gym|||
+Flasche|Flaschen|n|пляшка|bottle|||
+Flaschenöffner||n|відкривачка для пляшок|bottle opener|||
+Foto|Fotos|n|фото|photo|||
+fragen|frage,fragst,fragt,gefragt|n|питати|to ask|||
+frei||n|вільний|free|||
+freinehmen||n|узяти вихідний|to take time off|||
+Freitag||n|п'ятниця|Friday|||
+Freizeit||n|вільний час|free time|||
+Fremde|Fremder,Fremden|n|незнайомець|stranger|||
+Freund|Freunde,Freunden,Freundes|n|друг|friend|||
+freuen|freut,gefreut|n|радіти; «freut mich» — приємно познайомитися|to be glad|Freut mich!||
+frisch|frisches,frische,frischen|n|свіжий|fresh|||
+Fuß|Füße|n|нога (стопа)|foot|zu Fuß — пішки||
+Fußball||n|футбол|football|||
+fühlen||n|почуватися|to feel|||
+Führerscheinprüfung||n|іспит на водійські права|driving test|||
+Füllwort|Füllwörter|n|слово-зв'язка|filler word|||
+fünf||n|п'ять|five|||
+für||n|для, за|for|||
+geben|gab,gibt|n|давати; «es gibt» — є|to give; there is|||
+ganz|ganzen,ganze|n|цілий; зовсім|whole; quite|ganz gut||
+gar||n|зовсім (не)|at all|gar nicht||
+Geduld||n|терпіння|patience|||
+gefallen|gefällt|n|подобатися|to please, to like|Das gefällt mir.||
+gegenüber||n|навпроти|opposite|||
+Gehalt|Gehalts,Gehälter|n|зарплата|salary|||
+gehen|gehe,gehst,geht,geht's|n|іти|to go|Wie geht's?||
+machen|mache,machst,macht,gemacht,mach|n|робити|to do, to make|||
+genau||n|саме так, точно|exactly|Genau!||
+genauso||n|так само|just the same|||
+genug||n|досить|enough|||
+gerade||n|саме зараз|right now|||
+geradeaus||n|прямо|straight on|||
+gern||n|охоче, залюбки|gladly|Gern!||
+sagen|sage,sagst,sagt,gesagt,sag|n|казати|to say|||
+geschehen||n|траплятися; «gern geschehen» — нема за що|to happen|Gern geschehen!||
+sehen|sehe,siehst,sieht,gesehen|n|бачити|to see|Mal sehen.||
+Gespräch|Gespräche|n|розмова|conversation|||
+gestern||n|учора|yesterday|||
+gestresst||n|напружений|stressed|||
+suchen|suche,suchst,sucht,gesucht|n|шукати|to search|||
+getrennt||n|окремо|separately|getrennt zahlen||
+treffen|treffe,triffst,trifft,getroffen|n|зустрічати(ся)|to meet|||
+gewinnen|gewonnen|n|вигравати|to win|||
+wählen|gewählt|n|обирати|to choose|||
+glauben|glaube|n|вірити, думати|to believe, to think|||
+gleich||n|зараз; однаковий|in a moment; same|bis gleich||
+Glück||n|удача; щастя|luck|Viel Glück!||
+Glückwunsch|Glückwünsche|n|вітання|congratulations|Herzlichen Glückwunsch!||
+groß|große,großen,großes,Großes,größer,größeres,Größeres|n|великий|big|nichts Großes||
+Grund|Gründe,Grunde|n|причина; основа|reason|im Grunde — по суті||
+günstig|günstige,günstigere,günstigeres,Günstigeres|n|вигідний, недорогий|cheap, good value|||
+gut|gute,guten,gutes|n|добрий, добре|good|Guten Tag!||
+ha||c|ха|ha|||
+haben|habe,hast,hat,habt,hätte,hättest,hätten|n|мати|to have|||
+Halbzeit||n|тайм (у футболі)|half (match)|||
+hallo||n|привіт|hello|||
+halt||f|просто, ну що ж (так воно є)|just (that's how it is)|Das ist halt so.|Розмовне «просто так є», дуже південне й берлінське.|Casual «that's just how it is».
+halten|hält,hältst|n|тримати; «halten von» — думати про|to hold; to think of|Was hältst du davon?||
+Hauptsache||c|головне|the main thing|Hauptsache heiß.||
+Haus|Häuser,Hause|n|будинок|house|zu Hause — вдома||
+Hausaufgabe|Hausaufgaben|n|домашнє завдання|homework|||
+heiß||n|гарячий|hot|||
+heißen|heißt|n|називатися; означати|to be called; to mean|Wie heißt das?||
+helfen|hilfst,hilft|n|допомагати|to help|||
+herziehen|hergezogen|n|переїхати сюди|to move here|||
+herzlich|herzlichen|n|щирий|warm, sincere|Herzlich willkommen!||
+heute||n|сьогодні|today|||
+hey||c|гей, привіт|hey|||
+hi||c|привіт|hi|||
+hier||n|тут|here|||
+Hilfe||n|допомога|help|||
+hin||n|туди|there (direction)|||
+hinfahren||n|поїхати туди|to go there|||
+hm||c|хм|hmm|||
+hoffentlich||n|сподіваюся|hopefully|||
+Homeoffice||n|робота з дому|working from home|||
+hören||n|чути, слухати|to hear|Gut zu hören.||
+hoch|höher|n|високий; вищий|high; higher|||
+Hund|Hunde|n|собака|dog|||
+Hunger||n|голод|hunger|Ich habe Hunger.|«Ich habe Hunger» — «я голодний».|«Ich habe Hunger» means «I'm hungry».
+Hälfte||n|половина|half|||
+Hühnersuppe||n|курячий суп|chicken soup|||
+ich||n|я|I|||
+Idee|Ideen|n|ідея|idea|||
+sie|Sie,Ihnen,ihnen|n|вона; вони; Ви (ввічливо)|she; they; you (formal)|Können Sie…?|«Sie» з великої — ввічливе «Ви».|Capital «Sie» is the formal «you».
+ihr|Ihr,Ihre,Ihrem,ihre,ihrem|n|ви (друзі); її, їхній; Ваш|you (plural); her, their; your (formal)|||
+im||n|у (in dem)|in the|||
+immer||n|завжди|always|||
+in||n|в, у|in|||
+ins||n|у (in das)|into the|||
+interessant||n|цікавий|interesting|||
+Interesse||n|інтерес|interest|kein Interesse||
+irgendwie||f|якось, ніби|somehow, kind of|||
+irgendwo||n|десь|somewhere|||
+irgendwohin||n|кудись|somewhere (direction)|||
+sein|bin,bist,ist,sind,seid,war,wäre|n|бути|to be|||
+ja||n|так|yes|||
+Jahr|Jahre,Jahres|n|рік|year|||
+jed|jeden,jede,jeder,jedes|n|кожен|every|jeden Tag||
+jemand||n|хтось|someone|||
+jetzt||n|зараз|now|||
+Job|Jobs|n|робота|job|||
+kalt|kalte,kalten|n|холодний|cold|Mir ist kalt.|«Mir ist kalt» — мені холодно. «Ich bin kalt» — я холодна людина.|«Mir ist kalt» means you feel cold.
+können|kann,kannst,könnte,könnten,können|n|могти|can|||
+Karte|Karten|n|картка|card|mit Karte zahlen||
+Kartenzahlung||n|оплата карткою|card payment|||
+kaufen|kaufe,kaufst,kauft|n|купувати|to buy|||
+kaum||n|ледве, майже не|hardly|||
+kein|keine,keiner,keinen,keinem|n|жоден, ніякий|no, none|kein Problem|«Nicht ein» → «kein».|Use «kein» instead of «nicht ein».
+kennen|kenne,kennst,kennt|n|знати (когось, щось)|to know|||
+klappen|klappt|c|виходити, вдаватися|to work out|Es klappt!||
+klar||n|ясно; звісно|clear; sure|Alles klar!||
+Klasse||c|клас; чудово!|great!|||
+klein|kleine,kleinen|n|маленький|small|||
+klingen|klingt,klingst|n|звучати|to sound|Klingt gut!||
+klopfen||n|стукати|to knock|||
+kochen|kochst,koche|n|готувати|to cook|||
+Kollege|Kollegin,Kollegen|n|колега|colleague|||
+kommen|komme,kommst,kommt,komm|n|приходити|to come|||
+Kopf|Köpfe|n|голова|head|||
+kosten|kostet|n|коштувати|to cost|||
+krank||n|хворий|ill|||
+krass||s|шалений, жесть|wild, crazy|||
+Kuchen||n|пиріг, торт|cake|||
+kurz|kurze,Kurze,kürzer,Kürzeres,kürzeres|n|короткий; коротко|short; briefly|||
+Kurzem||n|нещодавно (vor Kurzem)|recently|vor Kurzem||
+Küche|Küchen|n|кухня|kitchen|||
+Küchengerät|Küchengeräte|n|кухонний прилад|kitchen appliance|||
+Kühlschrank||n|холодильник|fridge|||
+lang|lange,langen,langem,länger|n|довгий, довго|long|||
+langsam|langsamer|n|повільний, повільно|slow|||
+lassen|lass|n|залишати; «lass uns» — давай|to let|Lass uns gehen!||
+laufen|laufe,läuft|n|бігти; іти (про справи)|to run; to go|Wie läuft's?||
+Laune||n|настрій|mood|||
+laut||n|гучний|loud|||
+leben|lebt,lebe|n|жити|to live|||
+Lehrerin|Lehrer|n|викладачка, вчителька|teacher|||
+leer|leerem,leere|n|порожній|empty|||
+leid||n|«es tut mir leid» — мені шкода|sorry|Tut mir leid.||
+leider||n|на жаль|unfortunately|||
+leihen||n|позичати|to lend, to borrow|||
+lernen|lerne,lernst,lernt|n|вчити|to learn|||
+lesen||n|читати|to read|||
+letzte|letzten,letzter|n|останній, минулий|last|letzte Woche||
+Leute||n|люди|people|||
+lieber||n|краще, охочіше|rather|||
+liebsten||n|«am liebsten» — найбільше|most of all|||
+liegen|liegt|n|лежати|to lie|Es liegt mir auf der Zunge.||
+links||n|ліворуч|left|||
+los||n|вперед; «was ist los?» — що сталося?|off; going on|Los geht's!||
+Lust||n|бажання|desire|Lust haben||
+lustig||n|весело, смішно|fun, funny|||
+Lwiw||n|Львів|Lviv|||
+mal||c|разок; ну (пом'якшує)|just, once|Mal sehen.||
+mögen|mag,magst|n|любити, подобатися|to like|||
+man||n|(безособове) люди, ти|one, you|||
+manchmal||n|іноді|sometimes|||
+Meer|Meere|n|море|sea|||
+Meeting||n|нарада|meeting|||
+mehr||n|більше|more|||
+mein|meine,meinem,meiner,meines,meinen|n|мій|my|||
+Meinung|Meinungen|n|думка|opinion|Meiner Meinung nach…||
+meist|meiste,meisten,meistens|n|найбільше; зазвичай|most; usually|meistens||
+merken|merkst|n|помічати|to notice|||
+Metall||n|метал|metal|||
+mich||n|мене|me|||
+Miete||n|оренда|rent|||
+mieten||n|орендувати|to rent|||
+Milch||n|молоко|milk|||
+Minute|Minuten|n|хвилина|minute|||
+mir||n|мені|to me|||
+mit||n|з|with|||
+Mitbewohnerin|Mitbewohner|n|сусідка (сусід) по квартирі|flatmate|||
+Moment||n|момент; стривай|moment|Moment!||
+Monat|Monate|n|місяць|month|||
+morgen||n|завтра|tomorrow|||
+motivieren|motiviert|n|мотивувати|to motivate|||
+Musik||n|музика|music|||
+müssen|muss,musst,musste,müsste,müsstest|n|мусити|must, to have to|||
+möchten|möchte,möchtest|n|хотів би|would like|||
+möglich||n|можливий|possible|||
+Möglichkeit|Möglichkeiten|n|можливість, варіант|option|||
+müde||n|втомлений|tired|||
+na||c|ну; «na ja» — ну, як сказати|well|Na ja…|«Na ja» — вагання або часткова згода.|«Na ja» shows hesitation or partial agreement.
+nach||n|після; до (місто, країна); за (думкою)|after; to|nach Hause||
+Nachbar|Nachbarn,Nachbarin|n|сусід|neighbour|||
+Nachdenken||n|роздуми|thinking|ohne Nachdenken||
+Nachricht|Nachrichten|n|повідомлення|message|||
+Nachteil|Nachteile|n|недолік, мінус|disadvantage|||
+nachts||n|уночі|at night|||
+Name|Namen|n|ім'я, назва|name|||
+natürlich||n|звісно; природно|of course; naturally|||
+neben||n|поруч із; паралельно з|next to, alongside|||
+Nebenjob|Nebenjobs|n|підробіток|side job|||
+nehmen|nehme,nimmst,nimmt|n|брати|to take|Ich nehme…||
+nein||n|ні|no|||
+nervös||n|знервований|nervous|||
+nett||n|милий, приємний|nice|||
+neu|neue,neuen,neuer|n|новий|new|||
+nicht||n|не|not|||
+nichts||n|нічого|nothing|||
+niemand|niemanden|n|ніхто|nobody|||
+noch||n|ще|still, yet|noch einmal||
+normal|normaler,normale|n|звичайний|normal|||
+normalerweise||n|зазвичай|usually|||
+Nudeln||n|макарони|pasta|||
+nur||n|лише, тільки|only|||
+nächst|nächste,nächsten,Nächstes,nächstes|n|наступний|next|nächstes Mal||
+Nähe||n|близькість; «in der Nähe» — поруч|nearby|||
+nah|näher|n|близький; ближче|near; closer|||
+ob||n|чи|whether|||
+oder||n|або; «…, oder?» — так?|or; right?|||
+oft||n|часто|often|||
+oh||c|о, ой|oh|||
+ohne||n|без|without|||
+okay||c|гаразд|okay|||
+Ort|Orte|n|місце|place|||
+paar||n|кілька (ein paar)|a few|||
+Park|Parks|n|парк|park|||
+Party|Partys|n|вечірка|party|||
+passieren|passiert|n|траплятися|to happen|Was ist passiert?||
+passen|passt|n|підходити, пасувати|to suit, to fit|Passt dir…?||
+Pause|Pausen|n|перерва|break|||
+perfekt||n|ідеально|perfect|||
+Person|Personen|n|людина, особа|person|||
+Pizza||n|піца|pizza|||
+Plan|Pläne|n|план|plan|||
+plötzlich||n|раптом|suddenly|||
+Pommes||c|картопля фрі|chips|||
+pro||n|на, за (pro Woche)|per|||
+Problem|Probleme|n|проблема|problem|kein Problem||
+Projekt|Projekte|n|проєкт|project|||
+Prüfung|Prüfungen|n|іспит|exam|||
+Punkt|Punkte|n|пункт, думка; крапка|point|||
+Putzplan||c|графік прибирання|cleaning rota|||
+putzen|putzt|n|прибирати|to clean|||
+pünktlich||n|вчасно, пунктуальний|on time|||
+quasi||f|ніби, так би мовити|kind of, as it were|||
+quatschen||c|балакати|to chat|||
+Rad|Räder|n|велосипед; колесо|bike; wheel|mit dem Rad||
+Rechnung|Rechnungen|n|рахунок|bill|||
+reden||n|говорити|to talk|||
+reichen|reicht,reicht's|n|вистачати|to be enough|Das reicht.||
+Reise|Reisen|n|подорож|trip|||
+reisen||n|подорожувати|to travel|||
+rempeln|rempelt|c|штовхати|to bump into|||
+richtig|richtigen,richtige|n|правильно; справжній|right; real|||
+Ruhe||n|спокій|peace, quiet|in Ruhe||
+ruhig|ruhige,ruhiger,ruhigen|n|спокійний, тихий|quiet, calm|||
+Saft|Säfte|n|сік|juice|||
+Samstagnachmittag||n|субота вдень|Saturday afternoon|||
+Satz|Sätze,Sätzen|n|речення|sentence|||
+schade||n|шкода|what a shame|||
+schaffen|schaffe,schaffst,schafft|n|встигати, впоратися|to manage|Du schaffst das!||
+Schatz||c|скарб; золото (про людину)|treasure|||
+schicken|schick,schicke|n|надсилати|to send|||
+Schlaf||n|сон|sleep|||
+schlimm|Schlimmes,schlimmes|n|поганий, страшний|bad|nichts Schlimmes||
+Schluss||n|кінець|end|Schluss machen||
+schlagen|schlägst,schlägt|n|бити; «vorschlagen» — пропонувати|to hit; to suggest|Was schlägst du vor?||
+schnell|schneller|n|швидко|fast|||
+Schnitzel||n|шніцель|schnitzel|||
+schon||n|уже; таки|already; indeed|||
+schreiben|schreib,schreibe|n|писати|to write|Schreib mir!||
+Schritt|Schritte|n|крок|step|||
+schwierig|schwierigsten,Schwierigste|n|складний|difficult|das Schwierigste||
+schön|schönen,schöne,schönes|n|гарний|nice, beautiful|Schönen Tag noch!||
+sehr||n|дуже|very|||
+seit||n|з (часу), уже|since, for|||
+selbst||n|сам|oneself|||
+sich||n|себе, ся|oneself|||
+sicher||n|впевнений; напевно|sure|||
+sieben||n|сім|seven|||
+Sinn||n|сенс|sense|Das macht Sinn.||
+Situation|Situationen|n|ситуація|situation|||
+so||n|так|so|||
+sollen|soll|n|мати (повинен)|should|Was soll man machen.||
+Sonntag||n|неділя|Sunday|||
+sonst||n|інакше; «sonst noch etwas?» — ще щось?|else|||
+Sorge|Sorgen|n|турбота|worry|Keine Sorge!||
+sorry||c|вибач|sorry|||
+sozusagen||f|так би мовити|so to speak|||
+spannend|Spannendes,spannendes|n|захопливий|exciting|||
+Sparmodus||c|режим економії|power-saving mode|||
+Spiel|Spiele|n|гра, матч|game|||
+Sport||n|спорт|sport|||
+sprechen||n|говорити|to speak|||
+spät|später|n|пізно; пізніше|late; later|||
+Stadt|Städte|n|місто|city, town|in der Stadt||
+Stadtzentrum||n|центр міста|city centre|||
+stark|Starkes,starkes|n|міцний, сильний|strong|||
+stattdessen||n|натомість|instead|||
+Stau|Staus|n|затор|traffic jam|||
+stehen|steht|n|стояти; «was steht an?» — що на черзі?|to stand|||
+stellen|stelle|n|ставити|to put|den Wecker stellen||
+Stift|Stifte|n|ручка, олівець|pen|||
+stimmen|stimme,stimmst,stimmt|n|бути правдою; погоджуватися (zustimmen)|to be right|Stimmt!||
+Stock||n|поверх|floor|im zweiten Stock||
+stocken||n|запинатися|to falter|ins Stocken kommen||
+Straße|Straßen|n|вулиця|street|||
+Student|Studenten|n|студент|student|||
+Studium||n|навчання (в університеті)|studies|||
+Stück|Stücke|n|шматок|piece|ein Stück Kuchen||
+super||c|супер|great|||
+Supermarkt||n|супермаркет|supermarket|||
+süß|süßen,süße|n|солодкий; милий|sweet; cute|||
+Tag|Tage|n|день|day|||
+Tee||n|чай|tea|||
+teilweise||n|частково|partly|||
+Teilzeit||n|неповний робочий день|part-time|||
+Termin|Termine|n|зустріч, запис (на прийом)|appointment|Ich habe morgen einen Termin.|Не «термін»!|Not a «term»: it's an appointment.
+teuer||n|дорогий|expensive|||
+Tisch|Tische|n|стіл|table|||
+toll||c|чудово|great|||
+Tom||n|Том (ім'я)|Tom|||
+total|totales,Totales,totale|c|повний; повністю|total; totally|||
+trainieren||n|тренуватися|to train|||
+trinken|trinke,trinkst,trinkt|n|пити|to drink|||
+tschüss||c|бувай|bye|||
+tun|tut|n|робити|to do|Tut mir leid.||
+Uhr||n|годинник; година|clock; o'clock|um acht Uhr||
+Ukraine||n|Україна|Ukraine|aus der Ukraine||
+um||n|о (час); навколо|at; around|um sieben||
+umziehen|umzieht,umgezogen|n|переїжджати|to move house|||
+und||n|і|and|||
+ungefähr||n|приблизно|about|||
+Uni||c|університет|uni|||
+uns||n|нас, нам|us|||
+unterwegs||n|у дорозі|on the way|||
+vergessen||n|забувати; забутий|to forget|||
+verkaufen||n|продавати|to sell|||
+Verkehr||n|рух (транспорту)|traffic|||
+verloren||n|загублений, розгублений|lost|||
+vermissen|vermisse,vermisst|n|сумувати за|to miss|||
+verpassen|verpasst|n|пропустити|to miss|||
+verschieben||n|переносити|to postpone|||
+verschlafen||n|проспати|to oversleep|||
+verschütten|verschüttet|n|пролити|to spill|||
+Version|Versionen|n|версія|version|||
+Verspätung||n|запізнення|delay|||
+verstehen|verstehe,verstehst,versteht,verstanden|n|розуміти|to understand|||
+Versuch|Versuche|n|спроба|attempt|||
+versuchen|versuch|n|пробувати|to try|Versuch es!||
+vertreten||n|заміняти|to cover for|||
+viel|viele,vielen,Vielen|n|багато|a lot|Vielen Dank!||
+vielleicht||n|можливо|maybe|||
+vierzig||n|сорок|forty|||
+voll||c|повний; страшенно|full; totally|||
+vom||n|від (von dem)|from the|||
+von||n|від, з|from, of|||
+vor||n|перед; тому (vor einem Jahr)|before; ago|||
+vorher||n|раніше|before|||
+völlig||n|повністю|completely|||
+wahrscheinlich||n|мабуть|probably|||
+wandern|wandere|n|ходити в походи|to hike|||
+wann||n|коли|when|||
+warten||n|чекати|to wait|||
+warum||n|чому|why|||
+was||n|що|what|||
+Wasser||n|вода|water|||
+Wecker||n|будильник|alarm clock|||
+Weg|Wege|n|шлях, дорога|way|auf dem Weg||
+wegen||n|через|because of|||
+wegfahren|weggefahren|n|поїхати геть|to leave|||
+weil||n|бо, тому що|because|…, weil ich müde bin.|Після «weil» дієслово в кінці.|After «weil» the verb goes to the end.
+Weile||n|деякий час|a while|||
+weiter||n|далі|further, on|Mach weiter!||
+wissen|weiß,weißt|n|знати|to know|||
+welch|welche,welches,Welches,welcher|n|який|which|||
+wer|wen,wem|n|хто|who|||
+werden|werde,wirst,wird|n|ставати; буде (майбутній час)|to become; will|||
+Wetter||n|погода|weather|||
+WG||c|спільна квартира|flatshare|||
+wichtig|wichtige,wichtigen|n|важливий|important|||
+wie||n|як|how|||
+wieder||n|знову|again|||
+wiederholen||n|повторювати|to repeat|||
+Wiedersehen||n|«Auf Wiedersehen» — до побачення|goodbye|||
+wollen|will,willst,wollt,wollte,wollten,wolltest|n|хотіти|to want|Ich will…|«Ich möchte» звучить ввічливіше, ніж «ich will».|«Ich möchte» is politer than «ich will».
+willkommen||n|ласкаво просимо|welcome|||
+wir||n|ми|we|||
+wirklich||n|справді|really|||
+wo||n|де|where|||
+Woche|Wochen|n|тиждень|week|||
+Wochenende|Wochenenden|n|вихідні|weekend|am Wochenende||
+woher||n|звідки|where from|||
+wohin||n|куди|where to|||
+wohl||n|мабуть|probably|||
+wohnen|wohne,wohnst,wohnt|n|жити, мешкати|to live|||
+Wohnort||n|місце проживання|place of residence|||
+Wohnung|Wohnungen|n|квартира|flat|||
+Wort|Wörter,Wörtern,Worte|n|слово|word|||
+worum||n|про що|what about|||
+würde|würdest,würden|n|би (умовний спосіб)|would|||
+zahlen||n|платити|to pay|||
+zehn||n|десять|ten|||
+zeigen|zeigt|n|показувати|to show|||
+Zeit|Zeiten|n|час|time|||
+ziehen|zieht|n|тягнути; переїжджати|to pull; to move|||
+ziemlich||n|досить|quite|||
+Zimmer||n|кімната|room|||
+zu||n|до; занадто|to; too|||
+zuerst||n|спочатку|first|||
+zufrieden||n|задоволений|satisfied|||
+zuletzt||n|востаннє|last time|||
+zum||n|до (zu dem)|to the|zum Beispiel||
+Zunge|Zungen|n|язик|tongue|||
+zur||n|до (zu der)|to the|zur Arbeit||
+zusammen||n|разом|together|||
+zwanzig||n|двадцять|twenty|||
+zwei||n|два|two|||
+zweimal||n|двічі|twice|||
+zweite|zweiten,zweiter|n|другий|second|||
+ändern||n|змінювати|to change|||
+Änderung|Änderungen|n|зміна|change|||
+über|übers|n|про; над; через|about; over|||
+überhaupt||n|взагалі|at all|||
+überleben|überlebe,überlebst|n|виживати|to survive|||
+übrigens||f|до речі|by the way|Übrigens, …|Найприродніший спосіб змінити тему.|The most natural way to change the subject.
+wenn||n|якщо; коли|if; when|Wenn ich Zeit hätte…|Після «wenn» дієслово в кінці.|After «wenn» the verb goes to the end.
+wenig|wenige,weniger|n|мало|little, few|wenig Freizeit||
+langweilig||n|нудний; «mir ist langweilig» — мені нудно|boring; «mir ist langweilig» — I'm bored|Mir ist langweilig.|«Ich bin langweilig» — я нудна людина!|«Ich bin langweilig» means you're a dull person!
